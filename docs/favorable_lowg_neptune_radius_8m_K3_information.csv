@@ -1,0 +1,2 @@
+system,budget,area_m2,k_magnitude,throughput,live_seconds,resolving_power,extraction_arcsec2,pixels_per_bin,reads_per_exposure,read_noise_e,dark_e_s_pixel,thermal_temperature_k,thermal_emissivity,dit_seconds,peak_e_per_pixel_read,sigma_median_ppm,sigma_q16_ppm,sigma_q84_ppm,full_signal_norm,known_orbit_kinematic_norm,peak_physical_ppm
+lowg_neptune_radius,8m_K3,49.0,3.0,0.08,134,100000.0,0.08,8,67,12.0,0.003,280.0,0.1,2,11508.158254800015,606.1710569122642,591.6945003889743,653.1672548183017,3.5973009579315622,1.4609577678993992,140.69735429922892

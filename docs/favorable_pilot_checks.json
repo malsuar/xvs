@@ -1,0 +1,10 @@
+{
+  "searches": 2736,
+  "underlying_paired_realizations": 1368,
+  "seed_refinements_without_reported_convergence": 263,
+  "seed_refinements": 8208,
+  "maximum_null_start_spread": 0.5117789057558184,
+  "n_null_spreads_above_0p001": 43,
+  "numpy_version": "1.26.4",
+  "scipy_version": "1.15.3"
+}

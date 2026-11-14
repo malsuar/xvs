@@ -176,11 +176,45 @@ only the same source/configuration and worker partition. Independent nulls
 are required even after nuisance templates are removed, and all orbital
 phases are retained in the randomized-phase injections.
 
-The nonlinear CO emulator from the preceding step is required. The main pilot
+The nonlinear CO emulator from the preceding step is required. The blind pilot
 performs 1408 searches on 704 simulated data sets and can take tens of minutes.
 An identical command resumes completed trials; changed code/configuration
 requires a new tag. Empirical probabilities apply to the calibrated score,
 not to the subsequent nonlinear candidate-fit likelihood ratio.
+
+### Favorable-System Pilot
+
+The [predeclared synthetic-system protocol](docs/favorable_pilot_protocol.md)
+compares bright hosts, lower gravity and larger opaque companions. Its
+[working report](docs/favorable_pilot_report.md) includes numerical validation,
+instrumental counts, independently calibrated false alarms and recovery figures.
+The opacity and masks are recalculated, not obtained by scaling the old signal.
+The preceding CO spectral basis and ExoMol inputs are required.
+
+```bash
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/build_favorable_libraries.py --group reference
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/build_favorable_libraries.py --group lowg
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/compress_favorable_libraries.py
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/validate_favorable_libraries.py
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/audit_favorable_interpolation.py
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/audit_favorable_score.py
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/favorable_recovery.py --tag pilot
+PYTHONPATH=src python scripts/summarize_favorable_pilot.py --tag pilot
+PYTHONPATH=src python scripts/plot_favorable_pilot.py --tag pilot
+```
+
+The recovery command launches six independent system/brightness jobs and can
+take tens of minutes. Identical settings resume checkpointed trials. Changed
+source, validation or libraries require a new tag; do not rebuild libraries
+during an active run. All random-phase injections remain in the denominators.
+Local-support atmospheric splines and vectorized score accumulation are checked
+against the original numerical algorithms before calibration.
+
+These are **conditional planetary-frame tests**, not forecasts for Kepler-1625
+b-i or a complete massive-companion model. The large companion's mass enters
+the relative period, but unknown reflex/centre motion, its own stellar transit
+and atmosphere require a joint model before target-specific claims. The
+instantaneous Roche/Hill screens do not establish long-term tidal survival.
 
 ### Limitations
 

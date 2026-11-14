@@ -13,6 +13,8 @@ outputs/co_nonlinear_cache/
 outputs/co_blind_cache/
 outputs/co_blind_runs/
 outputs/co_observing_runs/
+outputs/favorable_cache/
+outputs/favorable_runs/
 data/observing/*.fits
 outputs/*.npz
 outputs/*.png
