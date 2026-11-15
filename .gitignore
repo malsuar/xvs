@@ -21,6 +21,7 @@ data/observing/multiband/
 data/screening/raw/
 outputs/species_screen_cache/
 outputs/ch4_opacity_cache/
+outputs/mixed_species_cache/
 data/observing/*.fits
 outputs/*.npz
 outputs/*.png

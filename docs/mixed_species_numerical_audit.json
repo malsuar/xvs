@@ -1,0 +1,37 @@
+{
+  "numerical_gate_passed": true,
+  "scope": "666K K2148 K=4 mixed linear-opacity model",
+  "refinements": [
+    {
+      "test": "fine_spectral",
+      "reference_noise_norm": 0.013866658134014938,
+      "moon_noise_norm": 0.0033702279657961613
+    },
+    {
+      "test": "pressure_nodes",
+      "reference_noise_norm": 0.0006399545368886262,
+      "moon_noise_norm": 7.242477537942035e-05
+    }
+  ],
+  "halved_derivative_step_relative_changes": [
+    {
+      "uncertainty": "linked_composition",
+      "kinematic_norm": 4.680911318755143e-05,
+      "depth_orthogonal_norm": 2.242006402819463e-05
+    },
+    {
+      "uncertainty": "independent_abundances",
+      "kinematic_norm": 3.98149407470072e-05,
+      "depth_orthogonal_norm": 1.5561192495905374e-05
+    },
+    {
+      "uncertainty": "tracer_contrasts",
+      "kinematic_norm": 4.012838385469841e-05,
+      "depth_orthogonal_norm": 1.5355433123698248e-05
+    }
+  ],
+  "tolerance": "pre-existing 0.1 noise-unit map and 2% derivative-step gates",
+  "absolute_completeness_passed": false,
+  "line_positions_validated": false,
+  "new_Monte_Carlo_trials": 0
+}

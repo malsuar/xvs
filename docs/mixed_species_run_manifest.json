@@ -1,0 +1,83 @@
+{
+  "new_Monte_Carlo_trials": 0,
+  "new_false_alarm_trials": 0,
+  "temperature": 666.0,
+  "numerical_gate_passed": true,
+  "all_species_nominal_temperature_native": false,
+  "absolute_completeness_passed": false,
+  "line_positions_validated": false,
+  "independent_norm_gain": 0.27397019809472867,
+  "tracer_norm_gain": 0.2680361386252361,
+  "final_norm_interpolation_sensitivity": {
+    "CH4_only": 0.0028315090508601592,
+    "linked_composition": 0.0016734362063791641,
+    "independent_abundances": 0.0014547911637472488,
+    "tracer_contrasts": 0.0009575450368579652
+  },
+  "water_controls": {
+    "interpolation_relative_l1": {
+      "minimum": 0.007266822407570845,
+      "maximum": 0.048213519932218424
+    },
+    "low_pressure_relative_l1": {
+      "minimum": 0.0001611709396291099,
+      "maximum": 0.000329516264930998
+    },
+    "held_out_700K_linear_relative_l1": {
+      "minimum": 0.03440461432727433,
+      "maximum": 0.19640733505427102
+    },
+    "held_out_700K_log_inverse_T_relative_l1": {
+      "minimum": 0.019776167144998035,
+      "maximum": 0.02368307355736892
+    }
+  },
+  "files": {
+    "scripts/fetch_mixed_opacity_inputs.py": "077f840d66a7ded80726e2b90d6b68d56712e1279a76db899677f0f9fc725cf6",
+    "scripts/mixed_species_core.py": "022a5d8a0ae1f9448f38cc476a2c7d36d2ab04ff104f9534a2e221f01f84020d",
+    "scripts/diagnose_mixed_species.py": "752822dbd9264d38f03bda0ecb67a8419e7f21aa0c27da6d6fd4892ec56212f7",
+    "scripts/audit_mixed_species.py": "8cdf9309674e2e3e00b915952954418c372d07e1b0fbd5409c68f44b3887f729",
+    "scripts/report_mixed_species.py": "5557f46c41d08f79fda56643b54e026053cb98141d5c656b2fb9952014bb4f61",
+    "src/xds/__init__.py": "bb5247f122ad9d8f746ee30d963ed2beaae003fb580506ddc1317d1c5529f46f",
+    "src/xds/cell_blocking.py": "e978a71b45b532c9cb7a51cd053ca9b692b3d8bd4415e5ec909acc47bf767671",
+    "src/xds/config.py": "c69e7865c836933fd4acf018c7d3934b33d7e7f7e65c149c8d2e94aa1bec06b1",
+    "src/xds/detectability.py": "a9d777a25070d47318d423de9f72cdc0b469774b2684648725a29d6b8331b8d1",
+    "src/xds/diagnostics.py": "be2c93c8e4f50a1fb95a636ec17a56f3206392a9b634317414062b422f0e1022",
+    "src/xds/dynamics.py": "8f37f195e2cd941a912cc4e928e6034b7c25820de71f19b1fa8d5d1d47675e84",
+    "src/xds/efficiency.py": "96f88c082ff447f57ad7b15f36340b28f5fad3dd324555a8bcb01b40afc9f519",
+    "src/xds/fast_orbit_bank.py": "afc13f3f618a1e0a82386447f3188155008480e9060ba9a04871cdff457e2256",
+    "src/xds/favorable_systems.py": "fb860f025f3e41b4a71b7fdc6906e0abe073bf9ce16ebf1b67cbed8b8039f6b6",
+    "src/xds/geometry.py": "fc09d5755ddd9bf278f82d35cb40ac0310f7953eef3b1aef681242675d8cfe9d",
+    "src/xds/local_spline_atmosphere.py": "63358e30dbe13bcee2afcf4d274299f2b06104a33c04349dbb806335b428cf14",
+    "src/xds/molecular.py": "1a298e2db52859ab30e97957a0baf2aec58b6a8c5ee4eb2653abf27ed08cde83",
+    "src/xds/moon_orbit.py": "25371d9ac469ae3fbd4881b5a0f5f6ad37f2d0a1205b407537c016169981f765",
+    "src/xds/moving_shadow.py": "89dff6cc474ac38d6284404f25ee933305125763d2e369938728173bf8b2c3bc",
+    "src/xds/multiband.py": "b4ea1910aeb74c5dd42080eae0099dec985c070fba19f49a13974866d8591d0e",
+    "src/xds/nonlinear_atmosphere.py": "695237b43c92849b8f255dcf7f4a10b9472b7d52a85a586b1a7e0b4c2129f83c",
+    "src/xds/observability.py": "acfe056f863f60d08ceeafda635449d41bd555ef14fd4ae3d56b6b2d078ffef6",
+    "src/xds/observing.py": "0f752ce92380aaaa1c673efb387662526fa9c9bf6905b76b58334c3a0a525dec",
+    "src/xds/observing_contamination.py": "4392e729f6bcc74a4c83f154c1f23369283f6b8da86f574ba432f7cb4546c97d",
+    "src/xds/orbit_search.py": "c5807f9a7f45de6778088f2048a7eef7db7dc09d39e4a9d9b0953e28ee07eff6",
+    "src/xds/penumbra.py": "e5e1ea4c83a1334ee65a90c9d53264d60e7cdab0e005dfe0c0b9010e5cc4b1af",
+    "src/xds/pretransformed_atmosphere.py": "1ed259bc5dc7310fb97d36b3c63ca32e63b01a7df920a100e416d08d6449e4f5",
+    "src/xds/reference.py": "e5513494e1011e39e24ea78bac47a833477b6039bc72577eb2b5e3402a7f4909",
+    "src/xds/rotation.py": "2b113b006a671dcaf73d7d726d5509adca82712d562a7553a48b3b3fdb040c93",
+    "src/xds/sampling.py": "f9c62f93aff9b41b1ab483d586b9b39feafc6e47c483a54744a44b768867c6b9",
+    "src/xds/screening.py": "2c55131bb08d7291c57bef8e10984118b2c6f0cad132f754b58b86ada9e5777b",
+    "src/xds/shadow.py": "c7e7707d26f582afb64ef33f69ba8c99836078f2f5f14fbd2d9c8cc9492e9349",
+    "src/xds/spectra.py": "7af701eb29147bd1aa27f08fe8d1da17df92d06d1d56e49296eaf02d39491f15",
+    "src/xds/stellar_cells.py": "3bf3ff62181ccce562f18de1cdf2898a7c70a45946b7c8bbca7bf4e2ba4a735d",
+    "src/xds/stellar_surface.py": "3e85d5a7c9c147026c1b2d14785fb56de633fe65e1d11032ec1b66366a6488df",
+    "src/xds/terminator.py": "772c74d75f9b1d142973d484c9a08ebf8d76a74278fa8d3a3634f1c8dca4a386",
+    "docs/mixed_species_diagnostics_linear.csv": "eabdd9ba25bc2a2318fac264671ca199aa8fefc7490acc77571aa5605019d624",
+    "docs/mixed_species_diagnostics_log_inverse_T.csv": "2e1ecc7502c8d6a2c3d5c237530818d11812d39db0310c30aebd4af319d4e885",
+    "docs/mixed_species_numerical_audit.json": "190cfb4f4f0a4202d7432e82421f24d9bf7c52bf6dccad0540eab375a1e570fe",
+    "docs/mixed_species_operator_linear.json": "bceefeba8a25974e5a270d1e42d3a1a852bc2126f634ff1b94ee425b638666af",
+    "docs/mixed_species_operator_log_inverse_T.json": "226023b59b301b9816b1b6255700d4a06872bfa4f2060f7419e60c40d9350604",
+    "docs/mixed_species_water_controls.csv": "45946f04e4f5f1b8714d943220872c4bf6199bf172e0871655ada94ee5cebf27",
+    "docs/mixed_species_water_reference.json": "23360cdff1fa539a75e933d3c0e0618699fb2c01c58465a5c71596ef7cb7354f",
+    "docs/ch4_opacity_run_manifest.json": "82161bc6dd73452e8f4b312361398dcd139784e142a25b710d2734affc243b08",
+    "docs/species_screen_run_manifest.json": "3e1ee2c9aeb5552607a38e3db2ec8aae238f5f3e0f3872686054a0dfe4f98e2e",
+    "outputs/multiband_cache/validation/geometry.npz": "b64592415b1a4e523506bd4ce878d79d2abe01ec7116079b843aad06ca9e3042"
+  }
+}

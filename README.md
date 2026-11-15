@@ -308,6 +308,32 @@ completeness or line-position accuracy. No new recovery/null trials are launched
 The raw crop remains in ignored `data/screening/raw/` with its source terms,
 content ETag, range checksums and crop hash recorded separately.
 
+### Mixed Atmosphere at 666 K
+
+The [mixed-species report](docs/mixed_species_report.md) compares CH4 alone with
+CH4/H2O/CO in K2148, summing abundance-weighted opacity **before saturation**.
+Independent molecular abundances are fitted in a local tangent diagnostic,
+with shared limb temperature/wind/width; a nested control also permits
+molecule-dependent winds and widths. The photons, geometry and instrument
+budget are unchanged. No Monte Carlo or false-alarm trials are added.
+
+```bash
+# Public HDF5 extraction requires h5py and requests, as in the CH4 reference step.
+PYTHONPATH=src python scripts/fetch_mixed_opacity_inputs.py
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/diagnose_mixed_species.py --mode linear
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/diagnose_mixed_species.py --mode log_inverse_T
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/audit_mixed_species.py
+PYTHONPATH=src python scripts/report_mixed_species.py
+```
+
+The preceding species-screen and CH4 reference data/geometry are prerequisites.
+H2O uses a separately pinned public pRT POKAZATEL high-resolution crop. At
+666 K CH4 is at a native opacity node, but H2O requires 600--700 K interpolation;
+thermal derivatives also remain subject to source-grid uncertainty. Independent
+abundances are not a chemical-equilibrium or population prediction. Results are
+conditional local norms, not calibrated detection significances. The original
+single-species results and production integration operator are preserved.
+
 ### Limitations
 
 This is a minimal forward model intended for reproducibility and exploratory

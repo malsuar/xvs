@@ -28,3 +28,10 @@ and pressure nodes, source content ETag, HTTP range checksums and crop SHA256
 are pinned in `docs/ch4_opacity_reference.json`. The cross-check report
 quantifies differences from the frozen screen without rewriting those inputs
 or claiming absolute completeness or experimentally validated line positions.
+
+`h2o_pokazatel_k2148.npz` is the corresponding public pRT warm-water crop for
+the mixed-atmosphere experiment. Its original source/schema, content ETag,
+partial-download checksums and exact crop hash are recorded in
+`docs/mixed_species_water_reference.json`. It is not the older public HITRAN
+water snapshot. The 666 K nominal water spectrum is interpolated, not a native
+table node; source and interpolation controls remain explicit in the report.
