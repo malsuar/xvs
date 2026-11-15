@@ -18,6 +18,8 @@ outputs/favorable_runs/
 outputs/multiband_cache/
 outputs/multiband_runs/
 data/observing/multiband/
+data/screening/raw/
+outputs/species_screen_cache/
 data/observing/*.fits
 outputs/*.npz
 outputs/*.png

@@ -252,6 +252,37 @@ bins, but the atmospheric/stellar/telluric histories are shared across bands.
 Every coverage has its own independent null calibration; old K thresholds and
 square-root line-count gains are not transferred to the combined conditions.
 
+### Molecular Information Before More Monte Carlo
+
+The [local-screen report](docs/species_screen_report.md) compares CO, H2O and
+CH4 separately in actual CRIRES+ H1567 and K2148 detector intervals. It includes
+local atmospheric uncertainty, an independent line-depth control, readout
+feasibility and numerical checks. These 43 deterministic diagnostics launch
+**no recovery or false-alarm simulations**. The preceding pilot is preserved.
+
+```bash
+PYTHONPATH=src python scripts/fetch_species_screen.py --client-wheel /path/to/skycalc_cli.whl
+for setting in H1567 K2148; do
+  for species in CO H2O CH4; do
+    OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/screen_species_information.py --setting "$setting" --species "$species"
+  done
+done
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/audit_species_screen.py
+PYTHONPATH=src python scripts/report_species_screen.py
+```
+
+The report reads these six canonical per-setting/per-species CSVs. Running the
+screen without filters instead writes one combined CSV. SkyCalc, requests and
+astropy are needed only for input fetching;
+the numerical screen uses the existing SciPy/NumPy dependencies. The prior
+CO inputs, PHOENIX crop and validated direct geometry are prerequisites.
+
+H2O/CH4 use hash-pinned public HITRAN snapshots, **not validated hot-complete
+lists**. Raw third-party data remain local in ignored `data/screening/raw/`.
+The preferred next candidate is K2148/CH4, conditional on spectroscopic and
+mixed-opacity validation; the screen does not authorize a larger Monte Carlo
+or provide a new detection significance.
+
 ### Limitations
 
 This is a minimal forward model intended for reproducibility and exploratory
