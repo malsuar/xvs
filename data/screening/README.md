@@ -20,3 +20,11 @@ PHOENIX crop and direct geometry, as described in the main README.
 
 The 640 K H2O/CH4 completeness gate is **not passed**. These provisional results
 must not be presented as a hot-complete spectrum or calibrated detection.
+
+The subsequent `ch4_hargreaves_k2148.npz` crop is a separate public opacity
+reference obtained from the officially linked petitRADTRANS Keeper share.
+It is not a raw registered HITEMP line file. Its schema, native temperature
+and pressure nodes, source content ETag, HTTP range checksums and crop SHA256
+are pinned in `docs/ch4_opacity_reference.json`. The cross-check report
+quantifies differences from the frozen screen without rewriting those inputs
+or claiming absolute completeness or experimentally validated line positions.

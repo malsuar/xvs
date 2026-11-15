@@ -283,6 +283,31 @@ The preferred next candidate is K2148/CH4, conditional on spectroscopic and
 mixed-opacity validation; the screen does not authorize a larger Monte Carlo
 or provide a new detection significance.
 
+### Public CH4 Hot-Opacity Cross-Check
+
+The [CH4 validation report](docs/ch4_opacity_validation_report.md) compares the
+standard-catalog screen with the public petitRADTRANS Hargreaves/HITEMP opacity
+table at R=1e6. A checked partial download extracts about 31 MB from the 5.8 GB
+file, retaining only K2148 and the relevant temperature/pressure nodes. No raw
+registered HITEMP files or credentials are needed. The original screen remains
+unchanged; the new adapter supplies opacity arrays to its same forward operator.
+
+```bash
+# h5py and requests are needed only for the public HDF5 extraction.
+PYTHONPATH=src python scripts/fetch_ch4_opacity_reference.py --extract
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/validate_ch4_opacity.py
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/audit_ch4_opacity_forward.py
+PYTHONPATH=src python scripts/report_ch4_opacity_validation.py
+```
+
+The preceding species-screen inputs and direct geometry are prerequisites.
+Native-temperature comparisons avoid interpolation of the nominal opacity;
+640 K interpolation and atmospheric derivatives have separate sensitivity
+controls. Numerical convergence does not certify absolute spectroscopic
+completeness or line-position accuracy. No new recovery/null trials are launched.
+The raw crop remains in ignored `data/screening/raw/` with its source terms,
+content ETag, range checksums and crop hash recorded separately.
+
 ### Limitations
 
 This is a minimal forward model intended for reproducibility and exploratory
