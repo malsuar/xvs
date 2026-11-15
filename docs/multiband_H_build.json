@@ -1,0 +1,15 @@
+{
+  "band": {
+    "name": "H",
+    "lower": 6000.0,
+    "upper": 6250.0,
+    "description": "CO second overtone"
+  },
+  "cache_key": "9b03fc7da6694c78",
+  "spectral_rank": 128,
+  "geometric_rank": 18,
+  "shadow_rank": 75,
+  "geometric_tail": 7.389661884430077e-13,
+  "spectral_tail": 8.694385309033635e-13,
+  "library_sha256": "449fa5b283a6271df8092846e87cb7111a1c21dc262c0fdbb834eabeeafebf44"
+}

@@ -15,6 +15,9 @@ outputs/co_blind_runs/
 outputs/co_observing_runs/
 outputs/favorable_cache/
 outputs/favorable_runs/
+outputs/multiband_cache/
+outputs/multiband_runs/
+data/observing/multiband/
 data/observing/*.fits
 outputs/*.npz
 outputs/*.png

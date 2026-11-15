@@ -33,3 +33,18 @@ python scripts/fetch_observing_templates.py --stellar-only
 The normal pilot reads the tracked CSV crops and does not need a live service.
 Regenerating templates changes their content fingerprint and requires a new
 Monte Carlo run tag; it must not silently reuse the existing calibration.
+
+## H/K/M extension
+
+`multiband_inputs.npz` is an exact compressed archive of the PHOENIX and ESO
+CSV crops used by the multi-band experiment, stored as numeric byte arrays.
+It is not an observed spectrum or a molecular planet template. The above
+source attributions and third-party data terms remain applicable; these data
+are not relicensed as the project's MIT software. The PHOENIX crop extends
+to1.55--4.95um; new ESO H/M intervals use the same declared airmass/PWV.
+
+`docs/multiband_inputs.json` retains original source/request/response hashes;
+`docs/multiband_archive.json` verifies the archive and each exact crop.
+`python scripts/fetch_multiband_inputs.py` restores/verifies these inputs
+without a network service. A new live download requires `--download` and
+must not silently replace a pinned input with different data.

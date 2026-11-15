@@ -23,3 +23,9 @@ columns, opacity exponentiation and instrument/geometry integration have been
 applied by the XVS experiment. They are not original ExoMol spectra and are
 provided under CC BY-SA 4.0 with the above attribution. No ExoMol endorsement
 is implied. The experiment is not a chemical-equilibrium calculation.
+
+The same attribution and CC BY-SA 4.0 terms apply to the derived H/K/M
+CO spectra and compressed libraries in `outputs/multiband_*.npz`.
+Their line populations, saturation, instrumental integration and annular
+geometry are recalculated per band; these are modified data products,
+not original ExoMol spectra or additional chemical species.

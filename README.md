@@ -216,6 +216,42 @@ the relative period, but unknown reflex/centre motion, its own stellar transit
 and atmosphere require a joint model before target-specific claims. The
 instantaneous Roche/Hill screens do not establish long-term tidal survival.
 
+### CO Multi-Band Coverage
+
+The [multi-band protocol](docs/multiband_protocol.md) extends the same
+low-gravity/large-companion system at K=3 to the CO fundamental (M),
+first overtone (K) and second overtone (H). These are three CO bands,
+not three molecular species. The [working report](docs/multiband_pilot_report.md)
+separates local information, calibrated candidate flags and an orbital
+estimator diagnostic. The original favorable-pilot results are preserved.
+
+```bash
+PYTHONPATH=src python scripts/fetch_multiband_inputs.py
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/build_multiband_libraries.py --band M
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/build_multiband_libraries.py --band H
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/validate_multiband.py
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/audit_multiband.py
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/multiband_recovery.py --tag pilot
+PYTHONPATH=src python scripts/report_multiband.py --tag pilot
+```
+
+The preceding favorable libraries and raw geometry must exist first. The fetch
+step restores the exact versioned compressed input crops by default.
+Downloading anew with `--download` requires requests, astropy and skycalc_cli
+(or its wheel via `--client-wheel`); changed inputs fail the pinned checks.
+Public input URLs and hashes are retained in `docs/multiband_inputs.json` and
+the compressed archive is verified using `docs/multiband_archive.json`.
+The three coverage workers perform 1368 blind searches and can take tens of
+minutes. Checkpoints resume only with identical source/inputs/settings.
+
+Combined coverage is conditional on **independent simultaneous detector arms**,
+not an available CRIRES+ mode. It does not grant a single-arm instrument three
+full transit observations at no time cost. Total source+background charge is
+screened for linearity in each arm. Photon noise is independent between disjoint
+bins, but the atmospheric/stellar/telluric histories are shared across bands.
+Every coverage has its own independent null calibration; old K thresholds and
+square-root line-count gains are not transferred to the combined conditions.
+
 ### Limitations
 
 This is a minimal forward model intended for reproducibility and exploratory

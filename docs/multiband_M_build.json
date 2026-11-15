@@ -1,0 +1,15 @@
+{
+  "band": {
+    "name": "M",
+    "lower": 2050.0,
+    "upper": 2220.0,
+    "description": "CO fundamental"
+  },
+  "cache_key": "82eb05ec43b3af59",
+  "spectral_rank": 128,
+  "geometric_rank": 51,
+  "shadow_rank": 128,
+  "geometric_tail": 8.745474507393594e-13,
+  "spectral_tail": 0.0,
+  "library_sha256": "0358d6886ad9f64bed9578e13026c24ba06ed19c0c4d06f2aeaebe55e1c41115"
+}
