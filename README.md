@@ -334,6 +334,37 @@ abundances are not a chemical-equilibrium or population prediction. Results are
 conditional local norms, not calibrated detection significances. The original
 single-species results and production integration operator are preserved.
 
+### Small Mixed-Atmosphere Recovery Pilot
+
+The [pilot report](docs/mixed_recovery_report.md) and
+[frozen protocol](docs/mixed_recovery_protocol.md) extend the mixed-opacity
+diagnostic to free lunar period and phase. A shared local atmospheric null
+includes independent molecular responses and both opacity-interpolation
+endpoints. Nonlinear patch mixtures supply the background and injected shadow;
+an intermediate opacity prescription is held out for validation. This is a
+conditional score experiment, not a joint bounded nonlinear retrieval.
+
+```bash
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/build_mixed_recovery.py
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/audit_mixed_recovery.py
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/mixed_recovery_pilot.py --tag pilot
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python scripts/report_mixed_recovery.py --tag pilot
+```
+
+The preceding mixed-species inputs and favorable-system moving geometry are
+prerequisites. The library, search banks and checkpointed trial records are
+ignored numerical outputs; their hashes and the versioned decision/calibration
+tables accompany the report. Resume requires identical source and inputs.
+Library construction and both full orbital banks require substantial memory
+and disk space; reporting reuses those banks without adding random draws.
+
+The 288 realizations comprise 156 calibration nulls, 72 independent validation
+nulls and 60 injections. The minimum empirical p-value is 0.025. There are no
+validation flags, five injection candidate flags, and no flagged candidates
+meeting the predefined orbital-agreement diagnostic. These small denominators
+do not establish precise false-alarm or recovery rates. Earlier experiments
+and the production operator remain unchanged.
+
 ### Limitations
 
 This is a minimal forward model intended for reproducibility and exploratory

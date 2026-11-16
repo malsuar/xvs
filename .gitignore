@@ -22,6 +22,8 @@ data/screening/raw/
 outputs/species_screen_cache/
 outputs/ch4_opacity_cache/
 outputs/mixed_species_cache/
+outputs/mixed_recovery_cache/
+outputs/mixed_recovery_runs/
 data/observing/*.fits
 outputs/*.npz
 outputs/*.png
