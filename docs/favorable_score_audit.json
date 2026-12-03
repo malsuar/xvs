@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "n_templates": 74752,
+  "active_rows": 592340,
+  "maximum_absolute_score_difference": 0.0,
+  "maximum_absolute_blocking_difference": 0.0,
+  "null_fit_seconds": 0.7195799170003738,
+  "original_grid_seconds": 2.121316917000513,
+  "vectorized_grid_seconds": 1.49964070799615,
+  "note": "same simulated array, same nonlinear null, same full orbit bank; no threshold is chosen here"
+}

@@ -1,0 +1,178 @@
+{
+  "catalog": "HITRANonline public measured-line snapshot; edition not identified by raw response",
+  "hot_completeness_validated": false,
+  "HITEMP_access": "registered account required; not downloaded or bypassed",
+  "files": {
+    "H2O_4000_5150.par": {
+      "url": "https://hitran.org/lbl/api",
+      "parameters": {
+        "iso_ids_list": 1,
+        "numin": 4000.0,
+        "numax": 5150.0
+      },
+      "sha256": "708abd0ae3d3da468c5aacc69f505debf25b7de71a9919404788e38991482dcf",
+      "bytes": 1636404
+    },
+    "H2O_5500_6900.par": {
+      "url": "https://hitran.org/lbl/api",
+      "parameters": {
+        "iso_ids_list": 1,
+        "numin": 5500.0,
+        "numax": 6900.0
+      },
+      "sha256": "8ae5171c31884bbb623ddd48329280c60df557aba06ffcae13c8bdd050b25d02",
+      "bytes": 2491636
+    },
+    "H2O.pf": {
+      "url": "https://www.exomol.com/db/H2O/1H2-16O/POKAZATEL/1H2-16O__POKAZATEL.pf",
+      "parameters": null,
+      "sha256": "39441c486f09e50fcc450e85e321dff968a2db4e8a606af50ae346cb293dae39",
+      "bytes": 260000
+    },
+    "CH4_4000_5150.par": {
+      "url": "https://hitran.org/lbl/api",
+      "parameters": {
+        "iso_ids_list": 32,
+        "numin": 4000.0,
+        "numax": 5150.0
+      },
+      "sha256": "0050c6c7570eb2454da0b968bfc92998f7cc8779518c30279ab976990219fb58",
+      "bytes": 9481290
+    },
+    "CH4_5500_6900.par": {
+      "url": "https://hitran.org/lbl/api",
+      "parameters": {
+        "iso_ids_list": 32,
+        "numin": 5500.0,
+        "numax": 6900.0
+      },
+      "sha256": "f26282b8df2cb62bc2ef0b7bd8e7ed2fc452b15428b61576ae04c76374a24a09",
+      "bytes": 5281605
+    },
+    "CH4.pf": {
+      "url": "https://www.exomol.com/db/CH4/12C-1H4/MM/12C-1H4__MM.pf",
+      "parameters": null,
+      "sha256": "b399c44980d139b11bfb374a033f8c51bb42c12e5ba9bfd1726156b9d441bb7d",
+      "bytes": 125000
+    },
+    "sky_H.csv": {
+      "source": "https://www.eso.org/observing/etc/doc/skycalc/helpskycalc.html",
+      "request": {
+        "parameters": {
+          "airmass": 1.3,
+          "pwv_mode": "pwv",
+          "season": 0,
+          "time": 0,
+          "pwv": 2.5,
+          "msolflux": 130.0,
+          "incl_moon": "N",
+          "moon_sun_sep": 90.0,
+          "moon_target_sep": 45.0,
+          "moon_alt": 45.0,
+          "moon_earth_dist": 1.0,
+          "incl_starlight": "Y",
+          "incl_zodiacal": "Y",
+          "ecl_lon": 135.0,
+          "ecl_lat": 90.0,
+          "incl_loweratm": "Y",
+          "incl_upperatm": "Y",
+          "incl_airglow": "Y",
+          "incl_therm": "N",
+          "therm_t1": 0.0,
+          "therm_e1": 0.0,
+          "therm_t2": 0.0,
+          "therm_e2": 0.0,
+          "therm_t3": 0.0,
+          "therm_e3": 0.0,
+          "vacair": "vac",
+          "wmin": 1450.0,
+          "wmax": 1790.0,
+          "wgrid_mode": "fixed_spectral_resolution",
+          "wdelta": 0.1,
+          "wres": 1000000,
+          "wgrid_user": [
+            500.0,
+            510.0,
+            520.0,
+            530.0,
+            540.0,
+            550.0
+          ],
+          "lsf_type": "none",
+          "lsf_gauss_fwhm": 5.0,
+          "lsf_boxcar_fwhm": 5.0,
+          "observatory": "paranal",
+          "temp_flag": 1
+        },
+        "raw_sha256": "3b17ae7e689a980e2571734624583f1f931ad146b9edd002187041a4f0ad0f96"
+      },
+      "sha256": "69c8e68ac29f7a68f5bf1c2c71cf4c398c7ce545104a6aad605f3ab18bbed6bb"
+    },
+    "sky_K.csv": {
+      "source": "https://www.eso.org/observing/etc/doc/skycalc/helpskycalc.html",
+      "request": {
+        "parameters": {
+          "airmass": 1.3,
+          "pwv_mode": "pwv",
+          "season": 0,
+          "time": 0,
+          "pwv": 2.5,
+          "msolflux": 130.0,
+          "incl_moon": "N",
+          "moon_sun_sep": 90.0,
+          "moon_target_sep": 45.0,
+          "moon_alt": 45.0,
+          "moon_earth_dist": 1.0,
+          "incl_starlight": "Y",
+          "incl_zodiacal": "Y",
+          "ecl_lon": 135.0,
+          "ecl_lat": 90.0,
+          "incl_loweratm": "Y",
+          "incl_upperatm": "Y",
+          "incl_airglow": "Y",
+          "incl_therm": "N",
+          "therm_t1": 0.0,
+          "therm_e1": 0.0,
+          "therm_t2": 0.0,
+          "therm_e2": 0.0,
+          "therm_t3": 0.0,
+          "therm_e3": 0.0,
+          "vacair": "vac",
+          "wmin": 1960.0,
+          "wmax": 2470.0,
+          "wgrid_mode": "fixed_spectral_resolution",
+          "wdelta": 0.1,
+          "wres": 1000000,
+          "wgrid_user": [
+            500.0,
+            510.0,
+            520.0,
+            530.0,
+            540.0,
+            550.0
+          ],
+          "lsf_type": "none",
+          "lsf_gauss_fwhm": 5.0,
+          "lsf_boxcar_fwhm": 5.0,
+          "observatory": "paranal",
+          "temp_flag": 1
+        },
+        "raw_sha256": "dbe166cdc3d3549f379475fa4cf5dba7925047cdf2c30ccc3d44e9d4c4da4840"
+      },
+      "sha256": "3381f841b3b5ce7dbc82758a30a6d4d6d0d7d02ac1e2ed9d4c881056df136ff5"
+    },
+    "phoenix_short_H.csv": {
+      "sources": [
+        {
+          "url": "https://phoenix.astro.physik.uni-goettingen.de/data/v2.0/HiResFITS/WAVE_PHOENIX-ACES-AGSS-COND-2011.fits",
+          "sha256": "9befb317a6d37bf8cf031e9ef1ba8a942f2f13786c953348f437aaffadf60f73"
+        },
+        {
+          "url": "https://phoenix.astro.physik.uni-goettingen.de/data/v2.0/HiResFITS/PHOENIX-ACES-AGSS-COND-2011/Z-0.0/lte05700-4.50-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits",
+          "sha256": "9ae75d3060d71e0cfecec968ea344daebefd43f781957f7407dabd17e18f41b1"
+        }
+      ],
+      "sha256": "022f98af609d19e4b7e9c01898556e2565306b2d099a0a20fd1a256e1f25203a"
+    }
+  }
+}

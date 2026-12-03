@@ -1,0 +1,12 @@
+{
+  "path": "data/observing/multiband_inputs.npz",
+  "sha256": "eac4d920fc18e0abb4c8481bd1d27b202a14e75c42f062aa1e01886adf3bdcea",
+  "csv_sha256": {
+    "phoenix.csv": "83133e527778570608d25605251a7cccad904670790e70ddf0b9ed19f7fc9f23",
+    "sky_H.csv": "8fb62afaee365a694b09dd5b778040b2968499801e95bc5b185f9d596d409b94",
+    "sky_K.csv": "c5d32f0719cbc4fec1bb61061460ce9d1d7453cedde2d1c1c62b5313615059d7",
+    "sky_M.csv": "132be6c1f8eef0528bdb29dcba0b47d7653854808660a07c809ff568217a0858"
+  },
+  "bytes": 10462699,
+  "note": "Exact third-party PHOENIX/ESO model crops. Source attribution/terms retained; not original observations or MIT software."
+}

@@ -1,0 +1,17 @@
+{
+  "searches": 1368,
+  "paired_underlying_realizations": 456,
+  "refinements_without_reported_convergence": 116,
+  "total_refinement_seeds": 4104,
+  "maximum_null_start_chi2_spread": 8.816029549052473e-06,
+  "null_spreads_above_0p001": 0,
+  "numpy_version": "1.26.4",
+  "scipy_version": "1.15.3",
+  "uniform_phase_nonzero_template_support": {
+    "K": 12,
+    "KM": 12,
+    "HKM": 12
+  },
+  "H_window_line_strength_fraction_of_5555_6667_at_640K": 0.06235357721366339,
+  "strongest_H_CO_line_um_at_640K": 1.5653502827374812
+}

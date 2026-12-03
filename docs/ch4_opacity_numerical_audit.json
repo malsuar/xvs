@@ -1,0 +1,24 @@
+{
+  "numerical_gate_passed": true,
+  "scope": "K2148 K=4 640K linear-opacity interpolation",
+  "refinements": [
+    {
+      "test": "fine_spectral",
+      "reference_noise_norm": 0.010858364121311696,
+      "moon_noise_norm": 0.0026210966271922476
+    },
+    {
+      "test": "pressure_nodes",
+      "reference_noise_norm": 2.670166368864681e-05,
+      "moon_noise_norm": 2.116500710801784e-06
+    }
+  ],
+  "half_derivative_step_relative_change": {
+    "kinematic_norm": 6.737724003547108e-05,
+    "depth_orthogonal_norm": 4.333546714430092e-05
+  },
+  "tolerance": "same pre-existing 0.1 noise-unit map and 2% derivative-step gates",
+  "absolute_completeness_passed": false,
+  "line_positions_validated": false,
+  "note": "Passing numerical controls is not a hot-list or retrieval validation."
+}

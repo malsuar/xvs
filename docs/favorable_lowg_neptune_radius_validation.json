@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "validation_key": "a4c8e71e15319f6f",
+  "off_grid": [
+    {
+      "test": 0,
+      "reference_error_noise_norm": 0.06526874931346606,
+      "moon_error_noise_norm": 0.01404494030757489,
+      "moon_relative_error": 0.003620861371995565
+    },
+    {
+      "test": 1,
+      "reference_error_noise_norm": 0.07624174584451944,
+      "moon_error_noise_norm": 0.03775416663315188,
+      "moon_relative_error": 0.007065390188047545
+    },
+    {
+      "test": 2,
+      "reference_error_noise_norm": 0.08307334468565677,
+      "moon_error_noise_norm": 0.030255512641427944,
+      "moon_relative_error": 0.006000776440148033
+    }
+  ],
+  "refinements": [
+    {
+      "refinement": "radial",
+      "reference_difference_noise_norm": 0.0007655730596894542,
+      "moon_difference_noise_norm": 0.0006052557634346236,
+      "moon_relative_difference": 0.0001396563430076938
+    },
+    {
+      "refinement": "combined",
+      "reference_difference_noise_norm": 0.000766884479853677,
+      "moon_difference_noise_norm": 0.0005917336235498356,
+      "moon_relative_difference": 0.0001361768469156133
+    },
+    {
+      "refinement": "domain",
+      "reference_difference_noise_norm": 4.561530019744199e-05,
+      "moon_difference_noise_norm": 3.206919271868135e-05,
+      "moon_relative_difference": 7.4054283619702925e-06
+    }
+  ],
+  "library_sha256": "1e2f0a977ddb913304c389411af0bd77e88b2cc90cfe881118e2607db01b9dda",
+  "spherical_vs_constant_g_reference_relative_difference": 0.042449224489068724,
+  "spherical_vs_constant_g_moon_relative_difference": 0.042816884241457416,
+  "basis_hash_note": "No old-signal amplitude scaling; direct uncompressed off-grid spectra",
+  "tolerance": "off-grid map errors<0.1 actual-noise units; shadow spatial/domain differences<2%"
+}

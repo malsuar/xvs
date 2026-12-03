@@ -1,0 +1,54 @@
+{
+  "band": "H",
+  "passed": true,
+  "budget": {
+    "area_m2": 49.0,
+    "k_magnitude": 3.0,
+    "throughput": 0.08,
+    "live_seconds": 111.306,
+    "resolving_power": 100000.0,
+    "extraction_arcsec2": 0.08,
+    "pixels_per_bin": 8,
+    "reads_per_exposure": 78,
+    "read_noise_e": 12.0,
+    "dark_e_s_pixel": 0.003,
+    "thermal_temperature_k": 280.0,
+    "thermal_emissivity": 0.1,
+    "dit_seconds": 1.427,
+    "peak_e_pixel_read": 12411.958156239181,
+    "retained_bins": 4082,
+    "total_bins": 4082,
+    "sigma_median_ppm": 529.7446880681362
+  },
+  "off_grid": [
+    {
+      "test": 0,
+      "reference_error": 7.317595101978877e-09,
+      "moon_error": 4.178942716207874e-06,
+      "moon_relative_error": 0.00011035931249995224
+    },
+    {
+      "test": 1,
+      "reference_error": 1.3005224532802236e-05,
+      "moon_error": 5.4656032810612136e-06,
+      "moon_relative_error": 0.00010662532445703051
+    },
+    {
+      "test": 2,
+      "reference_error": 4.949753887726145e-06,
+      "moon_error": 4.138702730209034e-06,
+      "moon_relative_error": 0.0001081857875654912
+    }
+  ],
+  "spectral_refinement": {
+    "reference_error": 9.30416513964157e-08,
+    "moon_error": 2.7102206525478243e-08
+  },
+  "combined_refinement": {
+    "reference_error": 2.47765324301846e-05,
+    "moon_error": 1.7596419051416467e-05,
+    "moon_relative_difference": 0.0004725535407060841
+  },
+  "spatial_checks": "144 radial cells,720 azimuths,32 exposure nodes versus72/480/16; new wavelength-dependent radial weights",
+  "library_sha256": "449fa5b283a6271df8092846e87cb7111a1c21dc262c0fdbb834eabeeafebf44"
+}

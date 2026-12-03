@@ -1,0 +1,41 @@
+[
+  {
+    "setting": "K2148",
+    "species": "CH4",
+    "offset": 0.0,
+    "valid": true,
+    "magnitude": 3.0,
+    "dit": 1.427,
+    "reads": 78,
+    "live_seconds": 111.306,
+    "peak_e_pixel_read": 9725.51798091198,
+    "pixels_per_bin": 10,
+    "sigma_median_ppm": 584.829516043896
+  },
+  {
+    "setting": "K2148",
+    "species": "CH4",
+    "offset": -30.0,
+    "valid": true,
+    "magnitude": 3.0,
+    "dit": 1.427,
+    "reads": 78,
+    "live_seconds": 111.306,
+    "peak_e_pixel_read": 9746.73550820637,
+    "pixels_per_bin": 10,
+    "sigma_median_ppm": 585.015090514059
+  },
+  {
+    "setting": "K2148",
+    "species": "CH4",
+    "offset": 30.0,
+    "valid": true,
+    "magnitude": 3.0,
+    "dit": 1.427,
+    "reads": 78,
+    "live_seconds": 111.306,
+    "peak_e_pixel_read": 9739.819166085008,
+    "pixels_per_bin": 10,
+    "sigma_median_ppm": 584.778663669435
+  }
+]

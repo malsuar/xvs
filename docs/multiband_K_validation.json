@@ -1,0 +1,32 @@
+{
+  "band": "K",
+  "passed": true,
+  "budget": {
+    "area_m2": 49.0,
+    "k_magnitude": 3.0,
+    "throughput": 0.08,
+    "live_seconds": 134,
+    "resolving_power": 100000.0,
+    "extraction_arcsec2": 0.08,
+    "pixels_per_bin": 8,
+    "reads_per_exposure": 67,
+    "read_noise_e": 12.0,
+    "dark_e_s_pixel": 0.003,
+    "thermal_temperature_k": 280.0,
+    "thermal_emissivity": 0.1,
+    "dit_seconds": 2,
+    "peak_e_pixel_read": 11508.199644318647,
+    "retained_bins": 3455,
+    "total_bins": 3468,
+    "sigma_median_ppm": 606.1710569122642
+  },
+  "K_agreement": {
+    "transmission": 0.0,
+    "radiance": 0.0,
+    "disk": 0.0,
+    "local": 0.0,
+    "nuisance": 0.0
+  },
+  "inherited_checks": "favorable_lowg_neptune_radius_validation.json",
+  "library_sha256": "098d8b1e8388351735d7779a5234fc907ce3eaada8f04b7102b20a3061e5ebfb"
+}

@@ -1,0 +1,17 @@
+stream,eta,family,rule,n,flags,fraction,ci95_low,ci95_high,no_overlap
+injection,0.0,combined_fixed_linear,flag_robust,12,1,0.08333333333333333,0.0021075932318602286,0.38479616515094406,0
+injection,0.0,combined_fixed_linear,orbit_match,12,0,0.0,0.0,0.26464846939705117,0
+injection,0.5,clean_fixed_mid,flag_robust,12,2,0.16666666666666666,0.02086252546009238,0.48413774868596704,0
+injection,0.5,clean_fixed_mid,orbit_match,12,0,0.0,0.0,0.26464846939705117,0
+injection,0.5,combined_fixed_mid,flag_robust,12,1,0.08333333333333333,0.0021075932318602286,0.38479616515094406,0
+injection,0.5,combined_fixed_mid,orbit_match,12,0,0.0,0.0,0.26464846939705117,0
+injection,0.5,combined_random_mid,flag_robust,12,0,0.0,0.0,0.26464846939705117,6
+injection,0.5,combined_random_mid,orbit_match,12,0,0.0,0.0,0.26464846939705117,6
+injection,1.0,combined_fixed_log,flag_robust,12,1,0.08333333333333333,0.0021075932318602286,0.38479616515094406,0
+injection,1.0,combined_fixed_log,orbit_match,12,0,0.0,0.0,0.26464846939705117,0
+validation,0.0,atmosphere,flag_robust,12,0,0.0,0.0,0.26464846939705117,
+validation,0.0,combined,flag_robust,12,0,0.0,0.0,0.26464846939705117,
+validation,0.5,atmosphere,flag_robust,12,0,0.0,0.0,0.26464846939705117,
+validation,0.5,combined,flag_robust,12,0,0.0,0.0,0.26464846939705117,
+validation,1.0,atmosphere,flag_robust,12,0,0.0,0.0,0.26464846939705117,
+validation,1.0,combined,flag_robust,12,0,0.0,0.0,0.26464846939705117,

@@ -1,0 +1,27 @@
+{
+  "realizations": 288,
+  "recipe_specific_searches": 576,
+  "robust_flags": 5,
+  "orbit_matches": 0,
+  "independent_null_flags": 0,
+  "independent_null_n": 72,
+  "min_empirical_p": 0.025,
+  "files": {
+    "scripts/audit_mixed_recovery.py": "3e94dce6510e5740b3d4f025cfa4a512976c25ff09d80004e29baf7b269e2ab0",
+    "scripts/build_mixed_recovery.py": "319b47b1aeb889680925768ce40d59fb8a6c08d1c03327f504fb2772a49bbd51",
+    "scripts/mixed_recovery_pilot.py": "54118851f03e6c99baee7bed8fdd0ab021ddb678ca5f64968bf33df1aa243aef",
+    "scripts/mixed_recovery_core.py": "97a33553f0dea699c71c235e2a8fb61c7f96fc74f760a1f34a241ba1fd6f0583",
+    "scripts/report_mixed_recovery.py": "6b3055c7398aa9341d7425a7796942ea08127dbf029234d5d21b6db90a0f9dcc",
+    "scripts/mixed_recovery_data.py": "61552d0f4a917fd0d6999b35d2c6142986dddff6a77b01607cf7b1b344591642",
+    "docs/mixed_recovery_protocol.md": "73e6ae5b44f0ebedf55d1bdc7474e91f35978c3303e0ac59a1e9b0a94cf5a9a2",
+    "docs/mixed_recovery_library.json": "6682dd65716ae4a666945a868893477b1e502e9c0a5602415e7d1959f001c0b4",
+    "docs/mixed_recovery_audit.json": "a6dbe6ff35d4b41088aada11e4a4750b5741a8317596c07293e7d54ba0e5ffe4",
+    "docs/mixed_recovery_pilot_config.json": "e5d36bf7bd500ca05e8f14613572bc2871088918d53f3395d1ea0b2d24b58592",
+    "docs/mixed_recovery_pilot_rates.csv": "e2129bb606b4974ad740926e3fb08ce6286978124170898ffd56054aa6663cb5",
+    "docs/mixed_recovery_pilot_decisions.csv": "41ff5043ebf9430f01d536e905bae348d9b609c5f83eada7d90bd232ae8f1859",
+    "docs/mixed_recovery_pilot_calibration.csv": "017b1208b7f0033bcb75e625f71edf40aa81f92af3d9a0e5ec5e9532fb5a0533",
+    "outputs/mixed_recovery_runs/pilot/config.json": "e5d36bf7bd500ca05e8f14613572bc2871088918d53f3395d1ea0b2d24b58592",
+    "outputs/mixed_recovery_runs/pilot/trials.jsonl": "338d0b7e742abb61da38f6286bce3efec199c6f4645566745102cf34605b72e1",
+    "outputs/mixed_recovery_library.npz": "f147b8a8e0c81cfb46c3fff31966259fd518091417f1a04054325437e8f4201e"
+  }
+}

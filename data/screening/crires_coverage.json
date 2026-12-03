@@ -1,0 +1,252 @@
+{
+  "source": "https://www.eso.org/sci/facilities/paranal/instruments/crires/doc/CRIRES_User_Manual_P116.1.pdf",
+  "document": "ESO-254264 P116.1, Table20; also valid P117/P118 per ESO documentation index",
+  "manual_sha256": "4d8ad63cb64e49e94e28aa9005fce7dc24400fe1b452c2788aac3351046e5822",
+  "vignetted_orders_excluded": true,
+  "settings": {
+    "H1567": {
+      "manual_page": 91,
+      "intervals": [
+        {
+          "order": 38,
+          "detector": 1,
+          "lower_nm": 1468.933,
+          "upper_nm": 1478.995
+        },
+        {
+          "order": 38,
+          "detector": 2,
+          "lower_nm": 1479.723,
+          "upper_nm": 1489.331
+        },
+        {
+          "order": 38,
+          "detector": 3,
+          "lower_nm": 1489.999,
+          "upper_nm": 1499.122
+        },
+        {
+          "order": 37,
+          "detector": 1,
+          "lower_nm": 1508.653,
+          "upper_nm": 1518.982
+        },
+        {
+          "order": 37,
+          "detector": 2,
+          "lower_nm": 1519.727,
+          "upper_nm": 1529.59
+        },
+        {
+          "order": 37,
+          "detector": 3,
+          "lower_nm": 1530.277,
+          "upper_nm": 1539.643
+        },
+        {
+          "order": 36,
+          "detector": 1,
+          "lower_nm": 1550.568,
+          "upper_nm": 1561.178
+        },
+        {
+          "order": 36,
+          "detector": 2,
+          "lower_nm": 1561.942,
+          "upper_nm": 1572.073
+        },
+        {
+          "order": 36,
+          "detector": 3,
+          "lower_nm": 1572.779,
+          "upper_nm": 1582.399
+        },
+        {
+          "order": 35,
+          "detector": 1,
+          "lower_nm": 1594.864,
+          "upper_nm": 1605.77
+        },
+        {
+          "order": 35,
+          "detector": 2,
+          "lower_nm": 1606.553,
+          "upper_nm": 1616.967
+        },
+        {
+          "order": 35,
+          "detector": 3,
+          "lower_nm": 1617.693,
+          "upper_nm": 1627.582
+        },
+        {
+          "order": 34,
+          "detector": 1,
+          "lower_nm": 1641.751,
+          "upper_nm": 1652.969
+        },
+        {
+          "order": 34,
+          "detector": 2,
+          "lower_nm": 1653.772,
+          "upper_nm": 1664.484
+        },
+        {
+          "order": 34,
+          "detector": 3,
+          "lower_nm": 1665.232,
+          "upper_nm": 1675.405
+        },
+        {
+          "order": 33,
+          "detector": 1,
+          "lower_nm": 1691.46,
+          "upper_nm": 1703.01
+        },
+        {
+          "order": 33,
+          "detector": 2,
+          "lower_nm": 1703.833,
+          "upper_nm": 1714.861
+        },
+        {
+          "order": 33,
+          "detector": 3,
+          "lower_nm": 1715.631,
+          "upper_nm": 1726.104
+        },
+        {
+          "order": 32,
+          "detector": 1,
+          "lower_nm": 1744.249,
+          "upper_nm": 1756.148
+        },
+        {
+          "order": 32,
+          "detector": 2,
+          "lower_nm": 1756.992,
+          "upper_nm": 1768.353
+        },
+        {
+          "order": 32,
+          "detector": 3,
+          "lower_nm": 1769.149,
+          "upper_nm": 1779.939
+        }
+      ]
+    },
+    "K2148": {
+      "manual_page": 92,
+      "intervals": [
+        {
+          "order": 28,
+          "detector": 1,
+          "lower_nm": 1972.256,
+          "upper_nm": 1986.385
+        },
+        {
+          "order": 28,
+          "detector": 2,
+          "lower_nm": 1987.41,
+          "upper_nm": 2000.926
+        },
+        {
+          "order": 28,
+          "detector": 3,
+          "lower_nm": 2001.873,
+          "upper_nm": 2014.734
+        },
+        {
+          "order": 27,
+          "detector": 1,
+          "lower_nm": 2045.34,
+          "upper_nm": 2059.983
+        },
+        {
+          "order": 27,
+          "detector": 2,
+          "lower_nm": 2061.032,
+          "upper_nm": 2075.043
+        },
+        {
+          "order": 27,
+          "detector": 3,
+          "lower_nm": 2076.014,
+          "upper_nm": 2089.352
+        },
+        {
+          "order": 26,
+          "detector": 1,
+          "lower_nm": 2124.02,
+          "upper_nm": 2139.214
+        },
+        {
+          "order": 26,
+          "detector": 2,
+          "lower_nm": 2140.304,
+          "upper_nm": 2154.844
+        },
+        {
+          "order": 26,
+          "detector": 3,
+          "lower_nm": 2155.863,
+          "upper_nm": 2169.707
+        },
+        {
+          "order": 25,
+          "detector": 1,
+          "lower_nm": 2208.96,
+          "upper_nm": 2224.749
+        },
+        {
+          "order": 25,
+          "detector": 2,
+          "lower_nm": 2225.886,
+          "upper_nm": 2240.997
+        },
+        {
+          "order": 25,
+          "detector": 3,
+          "lower_nm": 2242.063,
+          "upper_nm": 2256.446
+        },
+        {
+          "order": 24,
+          "detector": 1,
+          "lower_nm": 2300.945,
+          "upper_nm": 2317.377
+        },
+        {
+          "order": 24,
+          "detector": 2,
+          "lower_nm": 2318.557,
+          "upper_nm": 2334.281
+        },
+        {
+          "order": 24,
+          "detector": 3,
+          "lower_nm": 2335.367,
+          "upper_nm": 2350.327
+        },
+        {
+          "order": 23,
+          "detector": 1,
+          "lower_nm": 2400.875,
+          "upper_nm": 2418.003
+        },
+        {
+          "order": 23,
+          "detector": 2,
+          "lower_nm": 2419.21,
+          "upper_nm": 2435.596
+        },
+        {
+          "order": 23,
+          "detector": 3,
+          "lower_nm": 2436.646,
+          "upper_nm": 2452.223
+        }
+      ]
+    }
+  }
+}

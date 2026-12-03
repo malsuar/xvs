@@ -1,0 +1,70 @@
+{
+  "build_key": "e5a9096806c9d59f",
+  "sha256": "f147b8a8e0c81cfb46c3fff31966259fd518091417f1a04054325437e8f4201e",
+  "geometry_file": "outputs/favorable_cache/d229d66777da9b94/lowg_neptune_radius_geometry.npz",
+  "geometry_sha256": "5fcaf6a6f640edf4820c1e8119dcfe52821d8ac16cb4a8d072f4b84d96c0fd80",
+  "joint_spectral_rank": 994,
+  "shadow_spectral_rank": 147,
+  "null_rank": 201,
+  "depth_spectral_rank": 2,
+  "orthogonality_error": 8.637678615536682e-14,
+  "compression_checks": [
+    {
+      "eta": 0.0,
+      "anchor": 0,
+      "full_error_noise_norm": 1.599499158415312e-05,
+      "shadow_moment_relative_error": 1.4150886485325495e-13
+    },
+    {
+      "eta": 0.0,
+      "anchor": 1,
+      "full_error_noise_norm": 1.5994991584278405e-05,
+      "shadow_moment_relative_error": 1.234626256451332e-13
+    },
+    {
+      "eta": 0.0,
+      "anchor": 2,
+      "full_error_noise_norm": 1.599499158425721e-05,
+      "shadow_moment_relative_error": 1.6058387834597493e-13
+    },
+    {
+      "eta": 1.0,
+      "anchor": 0,
+      "full_error_noise_norm": 1.5994991584354102e-05,
+      "shadow_moment_relative_error": 1.4013343439881688e-13
+    },
+    {
+      "eta": 1.0,
+      "anchor": 1,
+      "full_error_noise_norm": 1.599499158423272e-05,
+      "shadow_moment_relative_error": 1.277096028671047e-13
+    },
+    {
+      "eta": 1.0,
+      "anchor": 2,
+      "full_error_noise_norm": 1.5994991584348888e-05,
+      "shadow_moment_relative_error": 1.6469186417794465e-13
+    },
+    {
+      "eta": 0.5,
+      "anchor": 0,
+      "full_error_noise_norm": 0.0015162867458286219,
+      "shadow_moment_relative_error": 1.8854351995489582e-05
+    },
+    {
+      "eta": 0.5,
+      "anchor": 1,
+      "full_error_noise_norm": 0.0031926237042159706,
+      "shadow_moment_relative_error": 4.119787962346238e-05
+    },
+    {
+      "eta": 0.5,
+      "anchor": 2,
+      "full_error_noise_norm": 0.0005177973543070752,
+      "shadow_moment_relative_error": 6.485944383632158e-06
+    }
+  ],
+  "source_geometry_relative_error": 0.0012805199506265915,
+  "scope": "local null; exact nonlinear patch-state spectra; midpoint held out of fitted basis",
+  "passed": true
+}

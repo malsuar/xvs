@@ -1,0 +1,17 @@
+{
+  "mode": "log_inverse_T",
+  "CH4_only_max_absolute_field_difference": 2.596664203102783e-17,
+  "new_Monte_Carlo_trials": 0,
+  "new_false_alarm_trials": 0,
+  "temperature": 666.0,
+  "budget": {
+    "valid": true,
+    "magnitude": 4.0,
+    "dit": 3,
+    "reads": 54,
+    "live_seconds": 162,
+    "peak_e_pixel_read": 8139.742917807394,
+    "pixels_per_bin": 10,
+    "sigma_median_ppm": 773.2954661361023
+  }
+}

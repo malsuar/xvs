@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "scope": "CH4 K2148 baseline K=4 zero-offset, strongest baseline screen",
+  "geometry_rank": 36,
+  "geometry_squared_tail": 3.3374141258071092e-15,
+  "shadow_relative_compression_error": 8.574505769422149e-11,
+  "refinements": [
+    {
+      "refinement": "fine_spectral",
+      "reference_noise_norm": 0.012344061077177603,
+      "moon_noise_norm": 0.0030267342171705694
+    },
+    {
+      "refinement": "pressure",
+      "reference_noise_norm": 2.1080547419576637e-06,
+      "moon_noise_norm": 1.8895320372090355e-07
+    }
+  ],
+  "halved_derivative_step_relative_change": {
+    "kinematic_norm": 3.25539728349159e-05,
+    "depth_orthogonal_norm": 1.4341695223934877e-05
+  },
+  "hot_line_completeness_passed": false,
+  "note": "Numerical convergence does not certify a warm-atmosphere measured-line catalog or a calibrated recovery."
+}

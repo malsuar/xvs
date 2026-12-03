@@ -1,0 +1,21 @@
+{
+  "fingerprint": "1cc97040b803b814e266be1d8076a876b230224b6acb7e97ac8bf2907e10f5f3",
+  "seed": 63240,
+  "n_calibration_per_group": 39,
+  "n_validation_per_group": 12,
+  "n_injections_per_group": 12,
+  "n_realizations": 288,
+  "n_recipe_searches": 576,
+  "alpha": 0.05,
+  "n_periods": 73,
+  "n_phases": 1024,
+  "interpolation_endpoints": [
+    0.0,
+    1.0
+  ],
+  "held_out_interpolation": 0.5,
+  "spectral_rank": 994,
+  "shadow_rank": 147,
+  "null_rank": 201,
+  "scope": "local atmospheric fit; exact nonlinear patch spectra; conditional frame"
+}

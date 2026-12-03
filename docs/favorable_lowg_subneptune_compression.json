@@ -1,0 +1,9 @@
+{
+  "geometric_rank": 33,
+  "spectral_rank": 116,
+  "geometric_relative_squared_tail": 7.286377565861233e-13,
+  "spectral_relative_squared_tail": 8.109337602093842e-13,
+  "raw_sha256": "5724940170e08e2bfa0b1cb0e6ee2f6e007ec7b9241f0a8ed139863620b52d04",
+  "fast_sha256": "ef64fb99dd9165e1f05678a0f3338c3dff2bc157d652fe36e788fc497385b1a2",
+  "note": "full molecular operator at all predeclared physical nodes; no observed/noisy trial is used"
+}

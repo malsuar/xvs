@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "method": "same tensor-product cubic spline; exact coefficient transform and compact 4x4x4 support",
+  "checks": [
+    {
+      "system": "bright_jupiter_earth",
+      "field_max_absolute_error": 8.673617379884035e-19,
+      "derivative_max_absolute_error": 1.7889335846010823e-18,
+      "prediction_max_absolute_error": 5.963111948670274e-19,
+      "jacobian_max_absolute_error": 1.3417001884508117e-18,
+      "cardinal_seconds": 0.007813625001290347,
+      "local_seconds": 0.003207292000297457
+    },
+    {
+      "system": "lowg_subneptune",
+      "field_max_absolute_error": 3.469446951953614e-18,
+      "derivative_max_absolute_error": 1.2902005852577503e-17,
+      "prediction_max_absolute_error": 6.938893903907228e-18,
+      "jacobian_max_absolute_error": 1.089623183347932e-17,
+      "cardinal_seconds": 0.007546542001364287,
+      "local_seconds": 0.002764333003142383
+    },
+    {
+      "system": "lowg_neptune_radius",
+      "field_max_absolute_error": 6.071532165918825e-18,
+      "derivative_max_absolute_error": 1.4094628242311558e-17,
+      "prediction_max_absolute_error": 4.336808689942018e-18,
+      "jacobian_max_absolute_error": 1.089623183347932e-17,
+      "cardinal_seconds": 0.007323167003050912,
+      "local_seconds": 0.0028211250028107315
+    }
+  ]
+}

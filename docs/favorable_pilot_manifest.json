@@ -1,0 +1,51 @@
+{
+  "procedure_fingerprints": {
+    "bright_jupiter_earth": "bf0a86142dc1a10944028a1c074180595827d6a5c313ff0fcdbd991238af98ec",
+    "lowg_subneptune": "c188a6c4b46ab9eeedcd14f848f1a23195efa59e5f7e27a54f7e6d0d51ba94a1",
+    "lowg_neptune_radius": "3a8c7cde12795ddc6683cf3676e3f728f884463421859f8875fff926fdda3620"
+  },
+  "source_sha256": {
+    "src/xds/efficiency.py": "96f88c082ff447f57ad7b15f36340b28f5fad3dd324555a8bcb01b40afc9f519",
+    "src/xds/local_spline_atmosphere.py": "63358e30dbe13bcee2afcf4d274299f2b06104a33c04349dbb806335b428cf14",
+    "src/xds/penumbra.py": "e5e1ea4c83a1334ee65a90c9d53264d60e7cdab0e005dfe0c0b9010e5cc4b1af",
+    "src/xds/config.py": "c69e7865c836933fd4acf018c7d3934b33d7e7f7e65c149c8d2e94aa1bec06b1",
+    "src/xds/terminator.py": "772c74d75f9b1d142973d484c9a08ebf8d76a74278fa8d3a3634f1c8dca4a386",
+    "src/xds/diagnostics.py": "be2c93c8e4f50a1fb95a636ec17a56f3206392a9b634317414062b422f0e1022",
+    "src/xds/observing_contamination.py": "4392e729f6bcc74a4c83f154c1f23369283f6b8da86f574ba432f7cb4546c97d",
+    "src/xds/fast_orbit_bank.py": "afc13f3f618a1e0a82386447f3188155008480e9060ba9a04871cdff457e2256",
+    "src/xds/stellar_surface.py": "3e85d5a7c9c147026c1b2d14785fb56de633fe65e1d11032ec1b66366a6488df",
+    "src/xds/__init__.py": "bb5247f122ad9d8f746ee30d963ed2beaae003fb580506ddc1317d1c5529f46f",
+    "src/xds/observability.py": "acfe056f863f60d08ceeafda635449d41bd555ef14fd4ae3d56b6b2d078ffef6",
+    "src/xds/orbit_search.py": "c5807f9a7f45de6778088f2048a7eef7db7dc09d39e4a9d9b0953e28ee07eff6",
+    "src/xds/screening.py": "2c55131bb08d7291c57bef8e10984118b2c6f0cad132f754b58b86ada9e5777b",
+    "src/xds/moving_shadow.py": "89dff6cc474ac38d6284404f25ee933305125763d2e369938728173bf8b2c3bc",
+    "src/xds/observing.py": "0f752ce92380aaaa1c673efb387662526fa9c9bf6905b76b58334c3a0a525dec",
+    "src/xds/geometry.py": "fc09d5755ddd9bf278f82d35cb40ac0310f7953eef3b1aef681242675d8cfe9d",
+    "src/xds/sampling.py": "f9c62f93aff9b41b1ab483d586b9b39feafc6e47c483a54744a44b768867c6b9",
+    "src/xds/molecular.py": "1a298e2db52859ab30e97957a0baf2aec58b6a8c5ee4eb2653abf27ed08cde83",
+    "src/xds/cell_blocking.py": "e978a71b45b532c9cb7a51cd053ca9b692b3d8bd4415e5ec909acc47bf767671",
+    "src/xds/reference.py": "e5513494e1011e39e24ea78bac47a833477b6039bc72577eb2b5e3402a7f4909",
+    "src/xds/detectability.py": "a9d777a25070d47318d423de9f72cdc0b469774b2684648725a29d6b8331b8d1",
+    "src/xds/moon_orbit.py": "25371d9ac469ae3fbd4881b5a0f5f6ad37f2d0a1205b407537c016169981f765",
+    "src/xds/nonlinear_atmosphere.py": "695237b43c92849b8f255dcf7f4a10b9472b7d52a85a586b1a7e0b4c2129f83c",
+    "src/xds/favorable_systems.py": "fb860f025f3e41b4a71b7fdc6906e0abe073bf9ce16ebf1b67cbed8b8039f6b6",
+    "src/xds/shadow.py": "c7e7707d26f582afb64ef33f69ba8c99836078f2f5f14fbd2d9c8cc9492e9349",
+    "src/xds/stellar_cells.py": "3bf3ff62181ccce562f18de1cdf2898a7c70a45946b7c8bbca7bf4e2ba4a735d",
+    "src/xds/rotation.py": "2b113b006a671dcaf73d7d726d5509adca82712d562a7553a48b3b3fdb040c93",
+    "src/xds/spectra.py": "7af701eb29147bd1aa27f08fe8d1da17df92d06d1d56e49296eaf02d39491f15",
+    "src/xds/dynamics.py": "8f37f195e2cd941a912cc4e928e6034b7c25820de71f19b1fa8d5d1d47675e84",
+    "scripts/build_favorable_libraries.py": "3396a5e4b5ce22b28ec94594d151cecdc7c987a0513c551ee231568f469d28a2",
+    "scripts/compress_favorable_libraries.py": "5795a746cf73f2ac09aa2c873195d4e601ea935f4796f0bfff87c71bb7f014e5",
+    "scripts/favorable_recovery.py": "ff8fff8e96223826ebaace39fb8836bcac652a588623757aaa3abace6bfc16e5",
+    "scripts/validate_favorable_libraries.py": "6050279aee462d4b290c53f4cbf2a9c29a409b653aabb49eaf459f6a7a40034e",
+    "scripts/audit_favorable_interpolation.py": "bd39a7fb8120035f0c0db5e0822b1bd580eb1eac8eff126c43e7b8de9a7a5648",
+    "scripts/audit_favorable_score.py": "a4be7aaa56ceb966be254b56806525e9a0c1f446d58a31feda43048e3555aa7e",
+    "scripts/plot_favorable_pilot.py": "685d4529d83ba3fbd7f151685d35223099805e7cd6e8e764f8e628cf2f5608f4",
+    "scripts/summarize_favorable_pilot.py": "2bbda1729f1a91712a04c5492ea4afbe79655c134589727a54e46bf8f1d6d731"
+  },
+  "accelerated_library_sha256": {
+    "bright_jupiter_earth": "7b9c37594e087ed2b798c15b8655096eeababdc05342f8bb38cf3c5f8fdc2543",
+    "lowg_subneptune": "ef64fb99dd9165e1f05678a0f3338c3dff2bc157d652fe36e788fc497385b1a2",
+    "lowg_neptune_radius": "098d8b1e8388351735d7779a5234fc907ce3eaada8f04b7102b20a3061e5ebfb"
+  }
+}

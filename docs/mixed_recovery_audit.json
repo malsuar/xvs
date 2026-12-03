@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "direct_checks": [
+    {
+      "test": "nominal_linear",
+      "period": 47.66416107383439,
+      "phase": 0.6938514446077179,
+      "noise_norm_error": 0.08760302521225,
+      "relative_error": 0.01936120713796983
+    },
+    {
+      "test": "nominal_log",
+      "period": 47.66416107383439,
+      "phase": 0.6938514446077179,
+      "noise_norm_error": 0.08713143771954034,
+      "relative_error": 0.019330178918000634
+    },
+    {
+      "test": "off_grid_midpoint",
+      "period": 49.09408590604943,
+      "phase": 0.7108514446077179,
+      "noise_norm_error": 0.0879685818470967,
+      "relative_error": 0.019348365503412717
+    }
+  ],
+  "explicit_score_max_error": 2.473582806361563e-07,
+  "known_nominal_orbit_residual_norm": 1.9234317825830232,
+  "joint_spectral_rank": 994,
+  "null_rank": 201,
+  "midpoint_not_used_to_fit_null_or_spectral_basis": true,
+  "thresholds": "0.1 noise units / 2% direct shadow; 1e-4 score; 1e-9 orthogonality"
+}

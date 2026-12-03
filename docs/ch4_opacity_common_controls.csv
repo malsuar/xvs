@@ -1,0 +1,7 @@
+protected_norm,kinematic_norm,depth_orthogonal_norm,atmospheric_rank,depth_projected_rank,opacity,interpolation,temperature,protected_cosine_with_HITRAN,diagnostic
+5.023600615301496,2.2935374307151886,1.6662129194955024,40,40,HITRAN,line_strength,640.0,1.0,same_HITRAN_Jacobian_and_depth_for_all_opacities
+4.332282630178695,2.396665531905803,1.997523430991015,40,40,Hargreaves_pRT,linear,640.0,0.941366447307525,same_HITRAN_Jacobian_and_depth_for_all_opacities
+4.337935100480781,2.3966745069353457,1.997008613264159,40,40,Hargreaves_pRT,log_inverse_T,640.0,0.9418092059872769,same_HITRAN_Jacobian_and_depth_for_all_opacities
+5.157552209938079,2.341995804075695,1.705219145086799,40,40,HITRAN,line_strength,666.0,1.0,same_HITRAN_Jacobian_and_depth_for_all_opacities
+4.4148564792188525,2.477618693066432,2.0912415373428814,40,40,Hargreaves_pRT,linear,666.0,0.9338609561791197,same_HITRAN_Jacobian_and_depth_for_all_opacities
+4.4148564792188525,2.477618693066432,2.0912415373428814,40,40,Hargreaves_pRT,log_inverse_T,666.0,0.9338609561791197,same_HITRAN_Jacobian_and_depth_for_all_opacities

@@ -1,0 +1,817 @@
+{
+  "source_url": "https://keeper.mpdl.mpg.de/d/ccf25082fda448c8a0d0/files/?p=%2Fopacities%2Flines%2Fline_by_line%2FCH4%2F12C-1H4%2F12C-1H4__Hargreaves.R1e6_0.3-28mu.xsec.petitRADTRANS.h5&dl=1",
+  "documentation": "https://petitradtrans.readthedocs.io/en/latest/content/available_opacities.html",
+  "source": "public petitRADTRANS Hargreaves/HITEMP opacity, not raw registered line files",
+  "source_etag": "020fb4abf030e3ceae43e2244445b4629dd0c726",
+  "source_bytes": 5842611000,
+  "downloaded_bytes": 31402809,
+  "source_schema": {
+    "DOI": {
+      "shape": [
+        1
+      ],
+      "dtype": "object",
+      "chunks": null,
+      "attributes": {
+        "additional_description": "None",
+        "contributor": "None",
+        "long_name": "Data object identifier linked to the data"
+      },
+      "values": [
+        "10.3847/1538-4365/ab7a1a"
+      ]
+    },
+    "Date_ID": {
+      "shape": [
+        1
+      ],
+      "dtype": "object",
+      "chunks": null,
+      "attributes": {
+        "long_name": "ISO 8601 UTC time (https://docs.python.org/3/library/datetime.html) at which the table has been created, along with the version of petitRADTRANS"
+      },
+      "values": [
+        "petitRADTRANS-v3.0.0a80_2023-10-13T08:44:33.290465"
+      ]
+    },
+    "bin_edges": {
+      "shape": [
+        4536180
+      ],
+      "dtype": "float64",
+      "chunks": null,
+      "attributes": {
+        "long_name": "Wavenumber grid",
+        "units": "cm^-1"
+      }
+    },
+    "mol_mass": {
+      "shape": [
+        1
+      ],
+      "dtype": "float64",
+      "chunks": null,
+      "attributes": {
+        "long_name": "Mass of the species",
+        "units": "AMU"
+      },
+      "values": [
+        16.0
+      ]
+    },
+    "mol_name": {
+      "shape": [
+        1
+      ],
+      "dtype": "object",
+      "chunks": null,
+      "attributes": {
+        "long_name": "Name of the species described"
+      },
+      "values": [
+        "CH4"
+      ]
+    },
+    "p": {
+      "shape": [
+        10
+      ],
+      "dtype": "float64",
+      "chunks": null,
+      "attributes": {
+        "long_name": "Pressure grid",
+        "units": "bar"
+      },
+      "values": [
+        1e-06,
+        9.999999999999999e-06,
+        9.999999999999999e-05,
+        0.001,
+        0.01,
+        0.09999999999999999,
+        1.0,
+        10.0,
+        100.0,
+        1000.0
+      ]
+    },
+    "t": {
+      "shape": [
+        16
+      ],
+      "dtype": "float64",
+      "chunks": null,
+      "attributes": {
+        "long_name": "Temperature grid",
+        "units": "K"
+      },
+      "values": [
+        81.0,
+        110.0,
+        148.0,
+        200.0,
+        270.0,
+        365.0,
+        493.0,
+        666.0,
+        900.0,
+        1215.0,
+        1641.0,
+        2000.0,
+        2217.0,
+        2500.0,
+        2750.0,
+        2995.0
+      ]
+    },
+    "temperature_grid_type": {
+      "shape": [
+        1
+      ],
+      "dtype": "object",
+      "chunks": null,
+      "attributes": {
+        "long_name": "Whether the temperature grid is \"regular\" (same temperatures for all pressures) or \"pressure-dependent\""
+      },
+      "values": [
+        "regular"
+      ]
+    },
+    "wlrange": {
+      "shape": [
+        2
+      ],
+      "dtype": "float64",
+      "chunks": null,
+      "attributes": {
+        "long_name": "Wavelength range covered",
+        "units": "\u00b5m"
+      },
+      "values": [
+        0.29999996732944095,
+        28.00001613989614
+      ]
+    },
+    "wnrange": {
+      "shape": [
+        2
+      ],
+      "dtype": "float64",
+      "chunks": null,
+      "attributes": {
+        "long_name": "Wavenumber range covered",
+        "units": "cm^-1"
+      },
+      "values": [
+        357.14265127695364,
+        33333.33696339585
+      ]
+    },
+    "xsecarr": {
+      "shape": [
+        10,
+        16,
+        4536180
+      ],
+      "dtype": "float64",
+      "chunks": null,
+      "attributes": {
+        "long_name": "Table of the cross-sections with axes (pressure, temperature, wavenumber)",
+        "units": "cm^2/molecule"
+      }
+    }
+  },
+  "range_checksums": [
+    {
+      "start": 0,
+      "end": 0,
+      "sha256": "e9b0c031f0493d3fd6b0b668260c79e7efe734bfd4b4115f9d82bc3be609c294"
+    },
+    {
+      "start": 0,
+      "end": 262143,
+      "sha256": "784e785130f07dbcf3305158988d2b04e652e4449c0e0fd4b1210572e4e173fe"
+    },
+    {
+      "start": 5842403328,
+      "end": 5842610999,
+      "sha256": "3a30e149ed620b42e75aecd2242bd8bc041409ab878e77a410275e0c9cc9b316"
+    },
+    {
+      "start": 18087936,
+      "end": 18350079,
+      "sha256": "9eb6d7f3fceb325c84cd82b600323dbca2717e76ec20ea61443ea04070575532"
+    },
+    {
+      "start": 27000832,
+      "end": 27262975,
+      "sha256": "75515ad9a61d7ca87ed345e24b1dcd835d1d4ab47a9821d1c31efd7f51d0680f"
+    },
+    {
+      "start": 22544384,
+      "end": 22806527,
+      "sha256": "265353332ac19b417716fb19554d8a194317517544b1bb8cb137d85f3a396ff5"
+    },
+    {
+      "start": 20185088,
+      "end": 20447231,
+      "sha256": "e16f8da0d8ad2c14b4a7696fd02bac85f0f63347a573037a16a501ea403fab2c"
+    },
+    {
+      "start": 19136512,
+      "end": 19398655,
+      "sha256": "5d43786d736bef08c806fdd137c4b1d0c2ab5588f6992f0965486c07e9da4c4b"
+    },
+    {
+      "start": 19660800,
+      "end": 19922943,
+      "sha256": "35962bf9c002aae6d19e5cee72e2eac2a0f39a83a57a0169529eecdd4c045655"
+    },
+    {
+      "start": 19398656,
+      "end": 19660799,
+      "sha256": "77ac8532dff5217c81fc6c0c4a96b0b246f8e4217eeb82a905634cd1c2743983"
+    },
+    {
+      "start": 21495808,
+      "end": 21757951,
+      "sha256": "0c00d769c4433981bb609c82f2da79a287e8d93bd09878d2f2be40e66bc0a84c"
+    },
+    {
+      "start": 20971520,
+      "end": 21233663,
+      "sha256": "7858188526e4338e671366863a7db9e957653a86332330730eea6fdc084112ef"
+    },
+    {
+      "start": 21233664,
+      "end": 21495807,
+      "sha256": "4fd3feccaf7ee7aba16cfca712c42b8226f0f50652369037080845116c5a3959"
+    },
+    {
+      "start": 19922944,
+      "end": 20185087,
+      "sha256": "6b63379b0107cc006fc0b26b5ae8d0977ca46e36a359cd845a499ddf624a5810"
+    },
+    {
+      "start": 20447232,
+      "end": 20709375,
+      "sha256": "b3c6a413c8eed66bcadf5f0b8edfc3938cebc983749454f3c05972c2f4b07a94"
+    },
+    {
+      "start": 20709376,
+      "end": 20971519,
+      "sha256": "24cdec1f156e91c69c8dd2aec027602f2e41c6d3601dce9fc174471897747418"
+    },
+    {
+      "start": 273154048,
+      "end": 273416191,
+      "sha256": "f2a012772605933c472129d51c8810f9e91189efa0f255240f06f9b70ec07741"
+    },
+    {
+      "start": 273416192,
+      "end": 273678335,
+      "sha256": "2873bf2a6b86c3e55acad17adad495c8ab39df41b90e01841231e663089932ae"
+    },
+    {
+      "start": 273678336,
+      "end": 273940479,
+      "sha256": "80770bac06615390d4780b03801145cef33cd0081649db5effaa2016d19b5a4d"
+    },
+    {
+      "start": 273940480,
+      "end": 274202623,
+      "sha256": "712b1b0a7b7b8acc2c199b45a80420e6d5cc04824c898ae7a2c45818716c064d"
+    },
+    {
+      "start": 274202624,
+      "end": 274464767,
+      "sha256": "3e894ce6c2cdc7a1f0203b61ba9a1c15d54d40080261758e4cef8348ecf62d52"
+    },
+    {
+      "start": 274464768,
+      "end": 274726911,
+      "sha256": "06da5ca99ad2e808d90bb7fa1874b59405f4faf9bc3f5e75e17ea5e2f1331467"
+    },
+    {
+      "start": 274726912,
+      "end": 274989055,
+      "sha256": "06dcd3096ba5b0afdcd683a25b1bed3b8618ced38249ced8615ea15f0b1d5a38"
+    },
+    {
+      "start": 274989056,
+      "end": 275251199,
+      "sha256": "d42d8e0a6c0309ac8eeab79d281793deeab2057b89254878d07ee2aee22a73ae"
+    },
+    {
+      "start": 275251200,
+      "end": 275513343,
+      "sha256": "2cddd85f79563d495d3e966f321d60a2ccd9b9803777ddcd8a10f295f391e774"
+    },
+    {
+      "start": 309592064,
+      "end": 309854207,
+      "sha256": "874c4b464c886e9984b87f0885fdc7f86909539f8fadd340f1cbf521eb6594a3"
+    },
+    {
+      "start": 309854208,
+      "end": 310116351,
+      "sha256": "f134af45cc87c25d9e5ff610faf1916f1b66bba7f074a0efe8d35e0895b0039e"
+    },
+    {
+      "start": 310116352,
+      "end": 310378495,
+      "sha256": "1aeac88780c98d396a8845c502eaa5ab9f66bcf3d77e81266052491673780b63"
+    },
+    {
+      "start": 310378496,
+      "end": 310640639,
+      "sha256": "3b58277931de30ff806f1d36e5c8d506a3beceaa4af34af2ab355f17a43dfff8"
+    },
+    {
+      "start": 310640640,
+      "end": 310902783,
+      "sha256": "b4f371cba4cc74308aaa56e912acc7dc30981bae34a5bca9311f68e4c2843e45"
+    },
+    {
+      "start": 310902784,
+      "end": 311164927,
+      "sha256": "264f058b8940b773726619c6cc488692fe2e63d5844088ae086ea14fa66b6ea5"
+    },
+    {
+      "start": 311164928,
+      "end": 311427071,
+      "sha256": "738b13f8e2379f4cf17d644e3a2282078eda937e85fb6a5427ad5cdb26e294ec"
+    },
+    {
+      "start": 311427072,
+      "end": 311689215,
+      "sha256": "5e49d9505a05da426d3e2df5df3213d22788951c7d2af739f9d091ef82886d9f"
+    },
+    {
+      "start": 345767936,
+      "end": 346030079,
+      "sha256": "2457b73b858e725fbd7f695d554515ae178a1693ea172d53f8a3a7a6925d71a0"
+    },
+    {
+      "start": 346030080,
+      "end": 346292223,
+      "sha256": "df3b3abf7f05ee559447ee03c339dea1e04211d1eb87510c4d5cf9af576428c7"
+    },
+    {
+      "start": 346292224,
+      "end": 346554367,
+      "sha256": "f4ddc5fc3d714f31c0a078716e66b4dfdcc9e6082fefab0fe303736c0de07f20"
+    },
+    {
+      "start": 346554368,
+      "end": 346816511,
+      "sha256": "e716a8843fedf6d607ee8d5f44b48b9b774ff56f885ebbbef2f8b7c6504c222f"
+    },
+    {
+      "start": 346816512,
+      "end": 347078655,
+      "sha256": "ee58c9e40ae93940e9fbfdd6b897c007b1c10bd9df0e46b68e9ab548c70adce5"
+    },
+    {
+      "start": 347078656,
+      "end": 347340799,
+      "sha256": "953970ad02fd9c2780cc9e930ba84b0125b200663b43d799ca64c07d0d15ba18"
+    },
+    {
+      "start": 347340800,
+      "end": 347602943,
+      "sha256": "3cbca255fae382a06da031e31525164acb359344078d29344641d33d726fddb3"
+    },
+    {
+      "start": 347602944,
+      "end": 347865087,
+      "sha256": "20b567c6487b2099a2781cdab1c236c4fb4c872b36d2d20cc598b980c52f8833"
+    },
+    {
+      "start": 347865088,
+      "end": 348127231,
+      "sha256": "14529c322c201380bd26d8de648f7b2ff1c49fed85871fb60350c4fc01462175"
+    },
+    {
+      "start": 853803008,
+      "end": 854065151,
+      "sha256": "f04b7a0afa8fb50d79e9acd0dce0885f9364baac95ee3d0b159ffed2566d095b"
+    },
+    {
+      "start": 854065152,
+      "end": 854327295,
+      "sha256": "4fa9b41998f9f539915c10a7b9dbd38d42adfbaa35c9a3b97e8a3dfd98a8d9a2"
+    },
+    {
+      "start": 854327296,
+      "end": 854589439,
+      "sha256": "40025b31ae104c3ffec380943c2a9f150559e3afe49c64918ae13cef1b3f576c"
+    },
+    {
+      "start": 854589440,
+      "end": 854851583,
+      "sha256": "2e8b840d07b7ecde39d0c21bd70b4fe3d0f9dec997d2bc0ece9e6e5d9bd1959d"
+    },
+    {
+      "start": 854851584,
+      "end": 855113727,
+      "sha256": "320faf57430ede60afde8a5c3a0fdc05244756c6a0636201093a946d9e0f30e7"
+    },
+    {
+      "start": 855113728,
+      "end": 855375871,
+      "sha256": "4bc24439fe0caf3aab624af2078f32aed3901ae9c1fba2380dfcf03b1b316cce"
+    },
+    {
+      "start": 855375872,
+      "end": 855638015,
+      "sha256": "baa57f089f0ad467e687c77c78943c7bba3b204e41fb6a516e1a5c4fa1bada97"
+    },
+    {
+      "start": 855638016,
+      "end": 855900159,
+      "sha256": "ec27b99d3e7fc88611ac3a06a41d13a783648586b55adff0d13cbb25d3808d4c"
+    },
+    {
+      "start": 855900160,
+      "end": 856162303,
+      "sha256": "cc775730303dd14f3d4eab29c304a89a67e48398758979499d11c6001908e428"
+    },
+    {
+      "start": 890241024,
+      "end": 890503167,
+      "sha256": "f8cb6f7cefd11a73886251f25366123d3ed6486ceb515b0ebc14eb008b45199f"
+    },
+    {
+      "start": 890503168,
+      "end": 890765311,
+      "sha256": "f66eb7355ea109805eaec9865a1127004e1e9a1ca43ae62be6c24438fd747573"
+    },
+    {
+      "start": 890765312,
+      "end": 891027455,
+      "sha256": "4163a106ac7c277c359b93620a5e53dd8c43a54a59faed84657ae5e07b813cbe"
+    },
+    {
+      "start": 891027456,
+      "end": 891289599,
+      "sha256": "3799be3dd852d547e68fe48781b5e10cabd8cc0d72f65bd97f8d2b5d7da0c9aa"
+    },
+    {
+      "start": 891289600,
+      "end": 891551743,
+      "sha256": "e81eed1066497303c41928c6886d72662ad3bb2f1c39ad9faf4552ff47eeea82"
+    },
+    {
+      "start": 891551744,
+      "end": 891813887,
+      "sha256": "c715235084a6696ba8417bb736f0a303f2a3ce0448bdb095137b22c846eaa981"
+    },
+    {
+      "start": 891813888,
+      "end": 892076031,
+      "sha256": "2f94cd03eac14ba6006fbd12f01708e02a07b4a947ca21fa2c7d88e5305e6607"
+    },
+    {
+      "start": 892076032,
+      "end": 892338175,
+      "sha256": "e0531f52309db801acedf72c64ea6dd868ed7a8d4385ad1bc0fc11da391de6e9"
+    },
+    {
+      "start": 926416896,
+      "end": 926679039,
+      "sha256": "b920331b0d97567210aec16ae21a607d07ca371443a44f737e013174d51d4d2f"
+    },
+    {
+      "start": 926679040,
+      "end": 926941183,
+      "sha256": "4c4370a6098fcb3b7b772164d58f2ba8abf4b8add562dd60ea47452f0cbee1c9"
+    },
+    {
+      "start": 926941184,
+      "end": 927203327,
+      "sha256": "bd8d4ba8e6bde89d4b9ef1cd6a757b28873825dbd3461d0f4c1516fd47a8efba"
+    },
+    {
+      "start": 927203328,
+      "end": 927465471,
+      "sha256": "40fd1762bc19dd896c8fd28731746be1397493707b0c4b1e404eeeffde1898b3"
+    },
+    {
+      "start": 927465472,
+      "end": 927727615,
+      "sha256": "5075eb006a499b090318c1711d88f10888af19e7a15996346c3f1044372a8231"
+    },
+    {
+      "start": 927727616,
+      "end": 927989759,
+      "sha256": "59eaa3eb872ef006f2de1371e1f231a1b0b144a21a79a5dfcf468d41c8a3c40d"
+    },
+    {
+      "start": 927989760,
+      "end": 928251903,
+      "sha256": "2b2e22ae72a80393952d4bafebabb365d158cb56ad67821bfe726b0823c76afa"
+    },
+    {
+      "start": 928251904,
+      "end": 928514047,
+      "sha256": "6a6de6d5a58f1177d4aa993a1f91eecc1b4fe90b21d230e3af5cb6708fdaddb6"
+    },
+    {
+      "start": 928514048,
+      "end": 928776191,
+      "sha256": "721057012dbb2183ec4476b2264697974f58c634a0066968a0d5f8cda0f27b14"
+    },
+    {
+      "start": 1434451968,
+      "end": 1434714111,
+      "sha256": "b20f43792ef38d2c3591f78c2318f63fabd58ab14f5a7d814b30e3ad19baf05c"
+    },
+    {
+      "start": 1434714112,
+      "end": 1434976255,
+      "sha256": "5e3bc2800516a87efa2e904cd21675459b5dbe94de07cf86245304fe9cf669b3"
+    },
+    {
+      "start": 1434976256,
+      "end": 1435238399,
+      "sha256": "b556e6d2732c5e776d3f20b2d505a0a3a61c4de4f12d9417edcb606176cb091d"
+    },
+    {
+      "start": 1435238400,
+      "end": 1435500543,
+      "sha256": "58f6d8a6521fae7b486d02a2b58061b0543a7963bc2e9ecb5f253c90a38168a7"
+    },
+    {
+      "start": 1435500544,
+      "end": 1435762687,
+      "sha256": "e69ae7680de0bb2be61cb69a53bf4164980388f525456e1ce3ece3917f67dd48"
+    },
+    {
+      "start": 1435762688,
+      "end": 1436024831,
+      "sha256": "0b67543940b0aadf1c550f2a670d3b2c8adf55fe568e2e3b6273498bb1a5b5c2"
+    },
+    {
+      "start": 1436024832,
+      "end": 1436286975,
+      "sha256": "094de9946412fb97fd78a92a2999bbc1a6154f9f89baff51551422cf6651f747"
+    },
+    {
+      "start": 1436286976,
+      "end": 1436549119,
+      "sha256": "c2de5c351fe2b1be1085e7b1c3dd0d486c7a296e125484fb35e222e87f58bc37"
+    },
+    {
+      "start": 1436549120,
+      "end": 1436811263,
+      "sha256": "26a40563278e058b9ee4c90a501975041bd46cae6d425e2b7d233d4e4dc5ba5f"
+    },
+    {
+      "start": 1470889984,
+      "end": 1471152127,
+      "sha256": "bf192a379342be48980775d3460f0c201e0e8b657a4aef951c40d4a0eeb9d28b"
+    },
+    {
+      "start": 1471152128,
+      "end": 1471414271,
+      "sha256": "6c5a73c2cf09900d023fdb34161cccf6790097b215b2beed111841bea103ebf4"
+    },
+    {
+      "start": 1471414272,
+      "end": 1471676415,
+      "sha256": "5260ff636f6097399187df887e1a6a485d73c63e4e0137a5afc1feb495057f96"
+    },
+    {
+      "start": 1471676416,
+      "end": 1471938559,
+      "sha256": "628699a7df1417fa2e2951a7adfc35042efd4cac2378da5b9ca2e3df01724e4f"
+    },
+    {
+      "start": 1471938560,
+      "end": 1472200703,
+      "sha256": "4d3af4951be36ff7749ec1a052b82f5cac9af96ef08266dfa5d3d279997fd317"
+    },
+    {
+      "start": 1472200704,
+      "end": 1472462847,
+      "sha256": "8de7d915983a769cb778943a2da4a98a09b211d7a95455f1cd682ed331cc53c5"
+    },
+    {
+      "start": 1472462848,
+      "end": 1472724991,
+      "sha256": "485fb71a3b0ff4186d897175fb86ed9f3ab2d6b53e5c8703ef31f509f585d0f4"
+    },
+    {
+      "start": 1472724992,
+      "end": 1472987135,
+      "sha256": "d92862902a1f4e9ecc0347d565fd3816dd4ec0ffaf2d06e1d1c6b29cdd565104"
+    },
+    {
+      "start": 1507065856,
+      "end": 1507327999,
+      "sha256": "824e35784ffc687d0bbe513afc78708223867030d1a8d73088b9b6e7d5693248"
+    },
+    {
+      "start": 1507328000,
+      "end": 1507590143,
+      "sha256": "582aa75a9f37c9d0f119f75d9a6e92831046939ca715b77b732fe315abe1dcc9"
+    },
+    {
+      "start": 1507590144,
+      "end": 1507852287,
+      "sha256": "4b14f248536b600487f920016e6c671e4ea751a18919e17b0662b4aeb448db90"
+    },
+    {
+      "start": 1507852288,
+      "end": 1508114431,
+      "sha256": "72213b1e043d18745e0db30a48e6c341e25aa026d0dc957030423e232680c4d4"
+    },
+    {
+      "start": 1508114432,
+      "end": 1508376575,
+      "sha256": "7c15e6e083231a6d60f4bc9b0b39c6baf73264dc66440a07f026a02eb3ca0a45"
+    },
+    {
+      "start": 1508376576,
+      "end": 1508638719,
+      "sha256": "65bfcf28f4f5d4f37a16acbadff9dc9b12560248ba507c29e59403582ccd6e09"
+    },
+    {
+      "start": 1508638720,
+      "end": 1508900863,
+      "sha256": "a3bcfdf3ee05d76b7b02d0a13d419a161fb6128f69bb37eb9365f2f96fadfc1a"
+    },
+    {
+      "start": 1508900864,
+      "end": 1509163007,
+      "sha256": "619b1e81787bd72fa8a1379d3a5bd872ee39e570ce1452f992f90a6bdebd2541"
+    },
+    {
+      "start": 1509163008,
+      "end": 1509425151,
+      "sha256": "146e0faea93ebc674c4ed371d5c87ef7617e077a1fd7949f8f7719e4108df93d"
+    },
+    {
+      "start": 2015100928,
+      "end": 2015363071,
+      "sha256": "5bbe252f3d2dd6a6b683c4aa36b458c9bd3ee550671390797b84d8fb6518d2a8"
+    },
+    {
+      "start": 2015363072,
+      "end": 2015625215,
+      "sha256": "a0e04b6a510ff0f55b9831e62b8affe48010357591505803d364f763ad7244dc"
+    },
+    {
+      "start": 2015625216,
+      "end": 2015887359,
+      "sha256": "30476e0c369eb5f67a020c5ad489e1b1ad1f76a2f0c3088eeee3104f5c26f9c7"
+    },
+    {
+      "start": 2015887360,
+      "end": 2016149503,
+      "sha256": "436af1bb33d1771285a8439f0dbfd83b3a5f69eab755f713c843fbc3ce9f096b"
+    },
+    {
+      "start": 2016149504,
+      "end": 2016411647,
+      "sha256": "c77d375af866ff62dd0459758846893f1fed5b4256ca1ea1438ea6e8b4140768"
+    },
+    {
+      "start": 2016411648,
+      "end": 2016673791,
+      "sha256": "4752004dc1a7ae703992d387073a874124691e56ce4321df1a46ee3e49575e4a"
+    },
+    {
+      "start": 2016673792,
+      "end": 2016935935,
+      "sha256": "afb1c9fc2e5ca8ce43312ab76b6137d123c0df6bc4e8dbdeb6e32bc87cc4f2cb"
+    },
+    {
+      "start": 2016935936,
+      "end": 2017198079,
+      "sha256": "7d2837fe882e21c979f876898467916790e3fd43b856c81d772051b18376d9e3"
+    },
+    {
+      "start": 2017198080,
+      "end": 2017460223,
+      "sha256": "28e473dbaf3653ed650721556039889dafbe01d4b287b3f771ad3f8b5dde70cd"
+    },
+    {
+      "start": 2051276800,
+      "end": 2051538943,
+      "sha256": "8d2e454b565b0070f2b4514741e4c416eaabc27da9976771647b996a7a0da45a"
+    },
+    {
+      "start": 2051538944,
+      "end": 2051801087,
+      "sha256": "0aae1ca92697981b98d58ffc409c676fc36b2673cdad0c28994e6a96ed0e2b0f"
+    },
+    {
+      "start": 2051801088,
+      "end": 2052063231,
+      "sha256": "94b1645275f32eb81bbd35fa9b319aecc7e8d85851f0c2a2d8dbe4ee08135b83"
+    },
+    {
+      "start": 2052063232,
+      "end": 2052325375,
+      "sha256": "a3164fda0268f2e037dd6fe3bb6606d8c3b05f78d9f99d4ff73934da6259bfb6"
+    },
+    {
+      "start": 2052325376,
+      "end": 2052587519,
+      "sha256": "ff930d7b58a7f3cca7d5939b6ecd4ea2af4dce017a531c1134b65fdf45cb12c2"
+    },
+    {
+      "start": 2052587520,
+      "end": 2052849663,
+      "sha256": "83fd148af4d06de994c87570a1dda518753355fb913537d92f37700a0a31d3cc"
+    },
+    {
+      "start": 2052849664,
+      "end": 2053111807,
+      "sha256": "8f343cbfd906eb7bb79866c7b7d70b6fc9835fe65c0a773db7a39d1bbdbdaa81"
+    },
+    {
+      "start": 2053111808,
+      "end": 2053373951,
+      "sha256": "b103f382889f608785f9449a7932842c14b368fff7c2b51dda9355dab678dc3c"
+    },
+    {
+      "start": 2053373952,
+      "end": 2053636095,
+      "sha256": "d14ab150538f30efe216ba1b8707a325903d58f090ad0b2eb2f6617af1bb8598"
+    },
+    {
+      "start": 2087714816,
+      "end": 2087976959,
+      "sha256": "1e3d8acb987a628acf454d8bd0dd28c2c3bfa38f8af8b5f56893759115757bea"
+    },
+    {
+      "start": 2087976960,
+      "end": 2088239103,
+      "sha256": "af4913adb6a49a40500a7879ae6d649a3aac4ed2598f7150af4f9f2b7edfccb9"
+    },
+    {
+      "start": 2088239104,
+      "end": 2088501247,
+      "sha256": "74db3061ca3f54765cf507d75a9eb8d168cd220f3b2655ad36167e3ddedb57b6"
+    },
+    {
+      "start": 2088501248,
+      "end": 2088763391,
+      "sha256": "d28d7ddda66468677816495fad1ab2f93b853fb116ea7251b1a17b9b2c6a023d"
+    },
+    {
+      "start": 2088763392,
+      "end": 2089025535,
+      "sha256": "c77e5b098ecdb8b3b5ad30189491a5ed58d27d7a11a7f3f559c507a9d6c2114f"
+    },
+    {
+      "start": 2089025536,
+      "end": 2089287679,
+      "sha256": "70896eb9ffb7664715dcacaa89470526e7950d7219bef5607e7d34897272faf4"
+    },
+    {
+      "start": 2089287680,
+      "end": 2089549823,
+      "sha256": "3e8487ddd413d45e4838c8d424cbe690820f20890d410853c53c7a18f9ff12f8"
+    },
+    {
+      "start": 2089549824,
+      "end": 2089811967,
+      "sha256": "794adbf0b7d59e2b38973b17485afc4a31d0e4597d191df04bf7be4f149a02cc"
+    },
+    {
+      "start": 2089811968,
+      "end": 2090074111,
+      "sha256": "195cd6d131b4e7f6c90f9f604b5c4ce23cfc80ffd0cc9f62961b14255b703294"
+    }
+  ],
+  "crop": "data/screening/raw/ch4_hargreaves_k2148.npz",
+  "crop_sha256": "b2afc1e73f718ec5c79462536b6ca87a21d8b9fa971442da63fd4da6ea261bd1",
+  "extraction": {
+    "wavenumber_request": [
+      3990.0,
+      5160.0
+    ],
+    "index_slice": [
+      2413413,
+      2670558
+    ],
+    "temperature": [
+      493.0,
+      666.0,
+      900.0
+    ],
+    "pressure": [
+      1e-06,
+      9.999999999999999e-06,
+      9.999999999999999e-05,
+      0.001
+    ]
+  },
+  "units": "cm^2/molecule; primary isotopologue as supplied",
+  "line_position_accuracy_validated": false,
+  "high_resolution_completeness_validated": false
+}
